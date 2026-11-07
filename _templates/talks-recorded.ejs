@@ -1,0 +1,25 @@
+<%
+  // Recorded talks as cards. Thumbnails come from YouTube; if they fail to load,
+  // the card keeps its dotted placeholder.
+  const recorded = items.filter(i => i.youtube);
+%>
+<div class="os-videos">
+<% for (const item of recorded) { %>
+  <a class="os-video" href="https://www.youtube.com/watch?v=<%- item.youtube %>" <%= metadataAttrs(item) %>>
+    <span class="os-video-thumb">
+      <img src="https://i.ytimg.com/vi/<%- item.youtube %>/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+      <span class="os-video-play" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M2 1l9 5-9 5z"/></svg></span>
+    </span>
+    <span class="os-video-meta"><%- item.date %> · <%- item.kind %></span>
+    <span class="os-video-title"><%- item.title %></span>
+    <span class="os-video-venue"><%- item.venue %></span>
+  </a>
+<% } %>
+</div>
+<script>
+  // Drop thumbnails that fail to load so the dotted placeholder shows instead
+  document.querySelectorAll(".os-video-thumb img").forEach(function (img) {
+    if (img.complete && img.naturalWidth === 0) { img.remove(); return; }
+    img.addEventListener("error", function () { img.remove(); });
+  });
+</script>

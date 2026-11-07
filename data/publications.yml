@@ -1,0 +1,106 @@
+# Publications. Add new entries anywhere; the pages sort by date.
+# For journal papers, put the journal link first and keep the free arXiv link after it.
+# type: journal | popular | thesis
+# selected: true  -> also shown on the home page
+# when: optional text shown in the gutter instead of the year
+
+- title: "Quantum circuit overhead"
+  authors: "O. Słowik, P. Dulian, A. Sawicki"
+  date: 2026-05-18
+  type: journal
+  selected: true
+  venue: "<em>Phys. Rev. A</em> 114 (2026)"
+  links:
+    - { label: "Journal", url: "https://doi.org/10.1103/vxx6-xtkz" }
+    - { label: "arXiv", url: "https://arxiv.org/abs/2505.00683" }
+
+- title: "Fundamental solutions of the heat equation on unitary groups establish an improved relation between ε-nets and approximate unitary t-designs"
+  authors: "O. Słowik, O. Reardon-Smith, A. Sawicki"
+  date: 2025-10-02
+  type: journal
+  selected: true
+  venue: "<em>J. Phys. A: Math. Theor.</em> 58, 445301 (2025)"
+  links:
+    - { label: "Journal", url: "https://doi.org/10.1088/1751-8121/ae0edc" }
+    - { label: "arXiv", url: "https://arxiv.org/abs/2503.08577" }
+
+- title: "Efficient reconstruction, benchmarking and validation of cross-talk models in readout noise in near-term quantum devices"
+  authors: "J. Tuziemski, F. B. Maciejewski, J. Majsak, O. Słowik, M. Kotowski, K. Kowalczyk-Murynka, P. Podziemski, M. Oszmaniec"
+  date: 2025-12-01
+  type: journal
+  venue: "<em>Open Syst. Inf. Dyn.</em> 32, 2550019 (2025)"
+  links:
+    - { label: "Journal", url: "https://doi.org/10.1142/S1230161225500192" }
+    - { label: "arXiv", url: "https://arxiv.org/abs/2311.10661" }
+
+- title: "Calculable lower bounds on the efficiency of universal sets of quantum gates"
+  authors: "O. Słowik, A. Sawicki"
+  date: 2023-03-01
+  type: journal
+  selected: true
+  venue: "<em>J. Phys. A: Math. Theor.</em> 56, 115304 (2023)"
+  links:
+    - { label: "Journal", url: "https://doi.org/10.1088/1751-8121/acbd24" }
+    - { label: "arXiv", url: "https://arxiv.org/abs/2201.11774" }
+
+- title: "Designing locally maximally entangled quantum states with arbitrary local symmetries"
+  authors: "O. Słowik, A. Sawicki, T. Maciążek"
+  date: 2021-05-01
+  type: journal
+  selected: true
+  venue: "<em>Quantum</em> 5, 450 (2021)"
+  links:
+    - { label: "Journal", url: "https://quantum-journal.org/papers/q-2021-05-01-450/" }
+    - { label: "arXiv", url: "https://arxiv.org/abs/2011.04078" }
+
+- title: "Is asymptotically safe inflation eternal?"
+  authors: "J. Chojnacki, J. Krajecka, J. H. Kwapisz, O. Słowik, A. Strąg"
+  date: 2021-04-01
+  type: journal
+  venue: "<em>J. Cosmol. Astropart. Phys.</em> 04, 076 (2021)"
+  links:
+    - { label: "Journal", url: "https://doi.org/10.1088/1475-7516/2021/04/076" }
+    - { label: "arXiv", url: "https://arxiv.org/abs/2101.00866" }
+
+- title: "A link between symmetries of critical states and the structure of SLOCC classes in multipartite systems"
+  authors: "O. Słowik, A. Sawicki, M. Hebenstreit, B. Kraus"
+  date: 2020-07-20
+  type: journal
+  venue: "<em>Quantum</em> 4, 300 (2020)"
+  links:
+    - { label: "Journal", url: "https://quantum-journal.org/papers/q-2020-07-20-300/" }
+    - { label: "arXiv", url: "https://arxiv.org/abs/1912.00099" }
+
+- title: "Quantum mechanical aspects in the MEMS/NEMS technology"
+  authors: "O. Słowik, K. Orłowska, D. Kopiec, P. Janus, P. Grabiec, T. Gotszalk"
+  date: 2016-03-01
+  type: journal
+  venue: "<em>Measurement Automation Monitoring</em> 62, no. 3 (2016)"
+
+- title: "The quantum computing stack: from algorithms to ions"
+  authors: "O. Słowik, G. Kasprowicz"
+  date: 2023-08-02
+  type: journal
+  venue: "<em>Elektronika: konstrukcje, technologie, zastosowania</em> 64, no. 8 (2023)"
+
+- title: "Electronic control system for the quantum computer infrastructure in the MIKOK project"
+  authors: "G. H. Kasprowicz, M. Sowiński, K. Poźniak, J. Szmidt, T. Przywódzki, P. Kulik, M. Kuś, Z. M. Wawrzyniak, P. Szczepański, O. Słowik, M. Życzkowski, P. Marć, A. Pakuła, A. Nawrat, K. Daniec, K. Wereszczyński, T. Kuczerski, R. Kawałek, M. Sadowski, W. Suleja, P. Witkowski"
+  date: 2023-08-01
+  type: journal
+  venue: "<em>Elektronika: konstrukcje, technologie, zastosowania</em> 64, no. 8 (2023)"
+
+- title: "Spectral gaps, t-designs and ε-nets in quantum computing"
+  authors: "O. Słowik"
+  date: 2026-06-25
+  type: thesis
+  venue: "PhD thesis, Center for Theoretical Physics, Polish Academy of Sciences. Defended 25 June 2026."
+  links:
+    - { label: "PDF", url: "https://www.cft.edu.pl/wp-content/uploads/2025/10/PhD_Thesis.pdf" }
+
+- title: "Rewolucja stanu: fantastyczne wprowadzenie do informatyki kwantowej"
+  authors: "P. Gawron, K. Kara, M. Cholewa, O. Słowik, K. Hendzel, M. Stefaniak, P. Biskupski"
+  date: 2021-08-16
+  type: popular
+  venue: "Comic book with a handbook on quantum computing, in Polish. Second, expanded edition, quantumz.io, 2021. ISBN 978-83-962049-0-5."
+  links:
+    - { label: "Book", url: "https://quantumz.io/book/" }

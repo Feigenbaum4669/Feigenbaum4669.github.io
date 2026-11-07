@@ -1,0 +1,6 @@
+---
+title: "Page not found"
+description: "The requested page does not exist."
+---
+
+Return to the [home page](/), or see the [publications](/publications.html) and the [blog](/posts/index.html).

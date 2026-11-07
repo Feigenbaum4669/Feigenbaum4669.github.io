@@ -1,0 +1,10 @@
+<dl class="os-posts">
+<% for (const item of items) { %>
+<dt><%- item.date %></dt>
+<dd <%= metadataAttrs(item) %>>
+  <a class="os-post-title" href="<%- item.path %>"><%- item.title %></a>
+  <% if (item.description) { %><span class="os-post-desc"><%- item.description %></span><% } %>
+  <% if (item.categories && item.categories.length) { %><span class="os-post-cats"><% for (const c of item.categories) { %><span class="os-tag"><%- c %></span><% } %></span><% } %>
+</dd>
+<% } %>
+</dl>

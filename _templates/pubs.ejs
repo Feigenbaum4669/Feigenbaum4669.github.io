@@ -1,0 +1,23 @@
+<%
+  // Publications: year (or a short status) hangs in the gutter, entries stack beside it.
+  const me = "O. Słowik";
+  let previous = null;
+%>
+<dl class="os-pubs">
+<% for (const item of items) {
+     const when = item.when ? item.when : item.date;
+     const first = when !== previous;
+     previous = when;
+     const authors = (item.authors || "").split(me).join("<strong>" + me + "</strong>");
+     const links = Array.isArray(item.links) ? item.links : [];
+     const main = links.length ? links[0].url : null;
+%>
+<% if (first) { %><dt><%- when %></dt><% } %>
+<dd <%= metadataAttrs(item) %>>
+  <% if (main) { %><a class="os-pub-title" href="<%- main %>"><%- item.title %></a><% } else { %><span class="os-pub-title"><%- item.title %></span><% } %>
+  <span class="os-pub-authors"><%= authors %></span>
+  <% if (item.venue) { %><span class="os-pub-venue"><%= item.venue %></span><% } %>
+  <% if (links.length) { %><span class="os-links-row"><% for (const l of links) { %><a href="<%- l.url %>"><%- l.label %></a><% } %></span><% } %>
+</dd>
+<% } %>
+</dl>

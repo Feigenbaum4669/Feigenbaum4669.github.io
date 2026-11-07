@@ -1,0 +1,18 @@
+<%
+  // Every talk, grouped by year in the gutter.
+  let previous = null;
+%>
+<dl class="os-talks">
+<% for (const item of items) {
+     const year = String(item.date).slice(-4);
+     const first = year !== previous;
+     previous = year;
+     const month = String(item.date).slice(0, -5);
+%>
+<% if (first) { %><dt><%- year %></dt><% } %>
+<dd <%= metadataAttrs(item) %>>
+  <span class="os-talk-title"><%- item.title %></span>
+  <span class="os-talk-meta"><span class="os-tag"><%- item.kind %></span><%- item.venue %> · <%- month %><% if (item.youtube) { %><a class="os-talk-video" href="https://www.youtube.com/watch?v=<%- item.youtube %>">Video ↗</a><% } %></span>
+</dd>
+<% } %>
+</dl>

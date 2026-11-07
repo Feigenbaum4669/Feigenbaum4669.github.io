@@ -1,35 +1,40 @@
 ---
 title: "Research"
+description: "The efficiency of universal quantum gate sets, approximate unitary designs and ε-nets, and the reliability of near-term quantum hardware."
+toc: true
+toc-title: "Contents"
 ---
 
-My research sits at the intersection of mathematical physics and quantum computing. The unifying question across most of my work is **how the geometry and group structure of quantum operations constrains what we can compute, and how well.**
+My research lies between mathematical physics and quantum computing. Its main theme is the efficiency of universal gate sets: how the geometry of the unitary group limits what can be computed with circuits over a fixed set of gates, and at what cost. A pedagogical introduction to this theme, in four parts with interactive figures, is available on the blog, starting with [Spectral gaps, t-designs and ε-nets, I](posts/spectral-gaps-designs-nets/index.qmd).
 
-## Current threads
+## PhD thesis
+
+[*Spectral gaps, t-designs and ε-nets in quantum computing*](https://www.cft.edu.pl/wp-content/uploads/2025/10/PhD_Thesis.pdf). Center for Theoretical Physics, Polish Academy of Sciences, defended on 25 June 2026. The research was carried out in the [Quantum Mathematics group](https://quantmath.pl) at CTP PAS.
+
+The Solovay–Kitaev theorem guarantees that every universal gate set closed under inverses approximates every unitary with circuits of polylogarithmic length, and some gate sets are known to achieve logarithmic length. The thesis bounds the efficiency of universal gate sets in terms of the spectral gaps of their moment operators, with an emphasis on gaps at finite scales, which can be computed numerically.
+
+Using a correspondence between δ-approximate *t*-designs and ε-nets based on heat kernels on the unitary group, the thesis derives a Solovay–Kitaev-type theorem with an improved dependence on δ and the same dependence on *t*. It gives a simple proof, with calculable constants, that the spectral gap decays at most polylogarithmically, and it introduces the *quantum circuit overhead*, a measure for comparing gate sets that admits simple upper bounds by formulas and numerics. Applied to random single-qubit gate sets, the Clifford+T gate set and the super-golden gates, these bounds show that the T gate is a markedly suboptimal completion of the Clifford group. All constants in the main results are explicit or computable.
+
+## Research themes
 
 ### Efficiency of universal gate sets
 
-A universal set of quantum gates can in principle approximate any unitary, but the *cost* of that approximation — how many gates you need for a given precision — depends sharply on the set. With Adam Sawicki I developed calculable lower bounds on this efficiency ([Słowik & Sawicki 2023](https://doi.org/10.1088/1751-8121/acbd24)), and more recently with Piotr Dulian we've studied the related notion of **circuit overhead** — the price of restricting to a fixed physical gate set rather than ideal continuous control ([arXiv:2505.00683](https://arxiv.org/abs/2505.00683)).
+A universal gate set can approximate every unitary, but the circuit length required for precision ε depends strongly on the gate set. Calculable lower bounds on the efficiency of universal gate sets, derived from spectral gaps at finite scales, are given in [*J. Phys. A* 56, 115304 (2023)](https://doi.org/10.1088/1751-8121/acbd24) ([arXiv](https://arxiv.org/abs/2201.11774)). The quantum circuit overhead, which compares gate sets of the same size directly, is introduced in [*Phys. Rev. A* 114 (2026)](https://doi.org/10.1103/vxx6-xtkz) ([arXiv](https://arxiv.org/abs/2505.00683)).
 
 ### t-designs and ε-nets
 
-Approximate unitary $t$-designs are finite ensembles that reproduce the first $t$ moments of the Haar measure on the unitary group; ε-nets are finite covers in the operator norm. The two notions are deeply linked, but the precise quantitative relationship has been an open question. In recent work with Reardon-Smith and Sawicki we use fundamental solutions of the heat equation on $U(d)$ to sharpen this correspondence ([arXiv:2503.08577](https://arxiv.org/abs/2503.08577)).
+Approximate unitary *t*-designs reproduce the first *t* moments of the Haar measure, and ε-nets cover the unitary group to precision ε. Fundamental solutions of the heat equation on unitary groups yield an improved relation between the two notions, established in [*J. Phys. A* 58, 445301 (2025)](https://doi.org/10.1088/1751-8121/ae0edc) ([arXiv](https://arxiv.org/abs/2503.08577)). [Part II](posts/spectral-gaps-ii-spherical-harmonics/index.qmd) of the blog series illustrates both notions on the Bloch sphere.
 
-### Reliability of NISQ hardware
+### Reliability of near-term hardware
 
-Cross-talk between qubits during readout is one of the dominant error sources on current devices. Together with the Oszmaniec group I contributed to a framework for efficiently reconstructing, benchmarking, and validating cross-talk noise models on real hardware ([arXiv:2311.10661](https://arxiv.org/abs/2311.10661)).
+Readout cross-talk is a major source of error in current quantum devices. Methods for the efficient reconstruction, benchmarking and validation of cross-talk models in readout noise are developed in [*Open Syst. Inf. Dyn.* 32, 2550019 (2025)](https://doi.org/10.1142/S1230161225500192) ([arXiv](https://arxiv.org/abs/2311.10661)).
 
-### Multipartite entanglement and SLOCC
+### Multipartite entanglement
 
-Earlier work, going back to my MSc thesis, concerns the structure of entanglement classes under stochastic local operations and classical communication (SLOCC). The main results characterise locally maximally entangled (LME) states with prescribed local symmetry groups ([*Quantum* **5**, 450](https://quantum-journal.org/papers/q-2021-05-01-450/)) and connect the symmetries of critical states to the SLOCC stratification of multipartite Hilbert space ([*Quantum* **4**, 300](https://quantum-journal.org/papers/q-2020-07-20-300/)).
+The earliest part of my work concerns entanglement classes under stochastic local operations and classical communication (SLOCC). Building on my BSc thesis in physics, [*Quantum* 4, 300 (2020)](https://quantum-journal.org/papers/q-2020-07-20-300/) ([arXiv](https://arxiv.org/abs/1912.00099)) shows how the symmetries of critical states determine the structure of SLOCC classes. The follow-up, based on my MSc thesis in physics, constructs locally maximally entangled states with arbitrary prescribed local symmetries ([*Quantum* 5, 450 (2021)](https://quantum-journal.org/papers/q-2021-05-01-450/); [arXiv](https://arxiv.org/abs/2011.04078)).
 
-## Selected talks
+## Applied work
 
-For a full list, see the [CV](cv.qmd). A few recordings:
+At the PwC Innovation Hub I work on quantum optimisation, with QUBO and VQE solvers for problems such as portfolio optimisation and salvage management, and I lead the PQC Quantum Lab, which evaluates post-quantum cryptography at the level of primitives and TLS and supports migration planning.
 
-- [*Fundamental solutions of heat equation on unitary groups*](https://www.youtube.com/watch?v=6Fhis9AoFK4), QI & QC Working Group, 2025
-- [*Transpilation of quantum circuits*](https://www.youtube.com/watch?v=PAUFgZZB4j0), Warsaw Quantum Computing Group, 2022
-- [*Designing locally maximally entangled quantum states*](https://www.youtube.com/watch?v=Wn3Lk0GRZ-o), CTP PAS, 2021
-
-## Collaborators
-
-Adam Sawicki (CTP PAS), Michał Oszmaniec (CTP PAS), Tomasz Maciążek (Bristol), Barbara Kraus (TU Wien / Innsbruck), Joel Klassen (Phasecraft), and the broader [QuantMath](https://quantmath.pl) group.
+Earlier, at Warsaw University of Technology, I contributed to the software stack of an ion-trap quantum computer, connecting ARTIQ and Sinara hardware control to higher-level quantum software. In the EuroHPC PL programme I developed error characterisation and mitigation methods for near-term processors, including the [QREM](https://pypi.org/project/qrem/) Python package.

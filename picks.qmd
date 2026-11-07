@@ -1,0 +1,34 @@
+---
+title: "Picks"
+description: "Recommended videos and channels on mathematics, physics and computing."
+---
+
+::: {.os-picks}
+
+## Mathematics
+
+**[Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)** · 3Blue1Brown. A geometric introduction to linear algebra that treats linear maps before matrices.
+
+**[Essence of Calculus](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr)** · 3Blue1Brown. The same geometric approach, applied to derivatives and integrals.
+
+**[Mathologer](https://www.youtube.com/@Mathologer)** · Extended treatments of elementary-looking problems that lead to substantial mathematics.
+
+**[Numberphile](https://www.youtube.com/@numberphile)** · Interviews with mathematicians, on topics ranging from major results to recreational problems.
+
+## Physics
+
+**[PBS Space Time](https://www.youtube.com/@pbsspacetime)** · General relativity, cosmology and quantum field theory, treated with more care than is usual in popular physics.
+
+**[The Biggest Ideas in the Universe](https://www.youtube.com/playlist?list=PLrxfgDEc2NxZJcWcrxH3jyjUUrJlnoyzX)** · A lecture series that forms a coherent introduction to modern theoretical physics.
+
+## Computing
+
+**[Computerphile](https://www.youtube.com/@Computerphile)** · Algorithms, security and other topics in computer science, often presented by the researchers who developed them.
+
+## General science
+
+**[Veritasium](https://www.youtube.com/@veritasium)** · Documentaries on science and engineering.
+
+:::
+
+Suggestions are welcome at [osslowik@gmail.com](mailto:osslowik@gmail.com).

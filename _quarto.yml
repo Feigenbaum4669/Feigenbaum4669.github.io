@@ -1,69 +1,58 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - "assets/**"
 
 website:
   title: "Oskar Słowik"
-  description: "Quantum computing researcher and engineer."
+  description: "Quantum computing researcher and engineer. PhD in physics from the Center for Theoretical Physics, Polish Academy of Sciences."
   site-url: https://feigenbaum4669.github.io
   repo-url: https://github.com/Feigenbaum4669/Feigenbaum4669.github.io
   favicon: assets/favicon.svg
   open-graph: true
-  twitter-card: false
-  search:
-    location: navbar
-    type: overlay
+  page-navigation: false
+  back-to-top-navigation: false
+  search: false
 
   navbar:
-    pinned: true
-    left:
-      - href: index.qmd
-        text: Home
-      - href: research.qmd
-        text: Research
-      - href: publications.qmd
-        text: Publications
-      - href: cv.qmd
-        text: CV
-      - href: posts/index.qmd
-        text: Blog
+    title: "Dr Oskar Słowik"
     right:
-      - icon: github
-        href: https://github.com/Feigenbaum4669
-        aria-label: GitHub
-      - icon: linkedin
-        href: https://www.linkedin.com/in/oskar-słowik-416b21111/
-        aria-label: LinkedIn
-      - icon: mortarboard-fill
-        href: https://scholar.google.com/citations?user=ZFtNZFEAAAAJ
-        aria-label: Google Scholar
-      - icon: envelope
-        href: mailto:osslowik@gmail.com
-        aria-label: Email
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Talks
+        href: talks.qmd
+      - text: CV
+        href: cv.qmd
+      - text: Blog
+        href: posts/index.qmd
+      - text: Picks
+        href: picks.qmd
 
   page-footer:
     left: "© 2026 Oskar Słowik"
-    right:
-      - text: "Built with [Quarto](https://quarto.org)"
-      - text: "Source on [GitHub](https://github.com/Feigenbaum4669/Feigenbaum4669.github.io)"
+    center: '<a class="os-delta" href="https://en.wikipedia.org/wiki/Feigenbaum_constants" title="The first Feigenbaum constant.">δ = 4.669 201 609 102 990 671 853 203 820…</a>'
+    right: "[Quarto](https://quarto.org) · [Source](https://github.com/Feigenbaum4669/Feigenbaum4669.github.io)"
 
 format:
   html:
+    lang: en
     theme:
-      light: [cosmo, styles.scss]
-      dark: [cosmo, styles.scss, styles-dark.scss]
-    css: styles.css
-    toc: true
-    toc-depth: 2
+      light: [styles.scss]
+      dark: [styles.scss, styles-dark.scss]
+    respect-user-color-scheme: true
+    include-in-header:
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap">
+    toc: false
+    toc-location: left
     grid:
-      sidebar-width: 250px
-      body-width: 850px
-      margin-width: 250px
-    code-copy: true
-    code-overflow: wrap
+      body-width: 760px
+      margin-width: 230px
     smooth-scroll: true
     link-external-newwindow: true
-    link-external-icon: false
-
-bibliography: references.bib
-csl: https://www.zotero.org/styles/apa
+    code-copy: true

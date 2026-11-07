@@ -1,0 +1,164 @@
+# Talks, seminars, posters and interviews. Newest first is handled by the page.
+# youtube: video id -> the talk also appears as a card under "Recorded"
+# kind: PhD defence | Invited | Conference | Seminar | Poster | Lecture | Interview
+
+- title: "Spectral gaps, t-designs and ε-nets in quantum computing"
+  date: 2026-06-25
+  kind: PhD defence
+  venue: "Center for Theoretical Physics PAS, Warsaw"
+
+- title: "Quantum Circuit Overhead"
+  date: 2025-05-15
+  kind: Invited
+  venue: "12th Workshop on Quantum Chaos and Localisation Phenomena, Institute of Physics PAS (remote)"
+
+- title: "Fundamental solutions of heat equation on unitary groups establish an improved relation between ε-nets and approximate unitary t-designs"
+  date: 2025-04-15
+  kind: Seminar
+  venue: "Quantum Information & Quantum Computing Working Group seminar (remote)"
+  youtube: 6Fhis9AoFK4
+
+- title: "The efficiency of universal sets of quantum gates"
+  date: 2023-03-15
+  kind: Poster
+  venue: "Near-term Quantum Computing 2020(+3), Warsaw"
+
+- title: "O komputerze kwantowym i jego resecie"
+  date: 2023-01-15
+  kind: Interview
+  venue: "NaukOVOpl, episode 632 (in Polish)"
+  youtube: T6E5P60n0L4
+
+- title: "The efficiency of universal sets of quantum gates"
+  date: 2023-02-15
+  kind: Poster
+  venue: "Quantum Information Processing (QIP 2023), Ghent"
+
+- title: "Introduction to quantum computing, parts I and II"
+  date: 2022-06-15
+  kind: Lecture
+  venue: "Guest lectures in Computer Architectures, Wrocław University of Science and Technology"
+
+- title: "Transpilation of quantum circuits"
+  date: 2022-03-15
+  kind: Seminar
+  venue: "Warsaw Quantum Computing Group, episode XXXVIII (remote)"
+  youtube: PAUFgZZB4j0
+
+- title: "Designing locally maximally entangled quantum states with arbitrary local symmetries"
+  date: 2021-10-15
+  kind: Seminar
+  venue: "Quantum Information and Quantum Computing Working Group, CTP PAS (remote)"
+  youtube: Wn3Lk0GRZ-o
+
+- title: "Variational quantum algorithms"
+  date: 2021-09-20
+  kind: Conference
+  venue: "Quantum Machine Learning conference (remote)"
+
+- title: "Designing locally maximally entangled states with arbitrary local symmetries"
+  date: 2021-09-10
+  kind: Poster
+  venue: "40+1 anniversary of the Center for Theoretical Physics PAS, Warsaw"
+
+- title: "Hybrid quantum-classical machine learning with TensorFlow and Cirq"
+  date: 2021-04-15
+  kind: Conference
+  venue: "Warsaw IT Days (remote)"
+
+- title: "Designing locally maximally entangled states with arbitrary local symmetries"
+  date: 2021-02-15
+  kind: Poster
+  venue: "CTP Quantum Information Days (remote)"
+
+- title: "An introduction to quantum programming with Python and Qiskit"
+  date: 2020-11-20
+  kind: Seminar
+  venue: "Warsaw Quantum Computing Group, episode XXII (remote)"
+  youtube: mBqg_kyHFFA
+
+- title: "Optimal ancilla-free Clifford+T approximation of z-rotations"
+  date: 2020-11-10
+  kind: Seminar
+  venue: "TeamNet group seminar (remote)"
+
+- title: "Fourier analysis and sampling for non-abelian groups: towards the non-abelian hidden subgroup problem, parts I and II"
+  date: 2020-05-15
+  kind: Seminar
+  venue: "Quantum computing working seminar (remote)"
+
+- title: "An introduction to quantum walks on graphs and their implementations"
+  date: 2019-12-15
+  kind: Seminar
+  venue: "CTP PAS seminar, Warsaw"
+
+- title: "Designing locally maximally entangled states with arbitrary local unitary symmetry"
+  date: 2019-12-10
+  kind: Conference
+  venue: "4th FOKA student conference in physics and optics, Wrocław"
+
+- title: "An introduction to quantum walks on graphs and their implementations"
+  date: 2019-11-15
+  kind: Seminar
+  venue: "Warsaw Quantum Computing Group, episode XI, Warsaw"
+  youtube: gtcnxhpeNEQ
+
+- title: "Symmetries of LME states and asymptotic SLOCC equivalence in multipartite quantum systems"
+  date: 2019-06-20
+  kind: Poster
+  venue: "51st Symposium on Mathematical Physics, Toruń"
+
+- title: "Manifolds in the language of sheaves and functors, parts I–III"
+  date: 2019-06-10
+  kind: Seminar
+  venue: "The Algebra & Geometry of Modern Physics seminar, University of Warsaw"
+
+- title: "An introduction to quantum information science"
+  date: 2019-04-15
+  kind: Conference
+  venue: "6th OMatKo! student mathematics conference, Wrocław"
+
+- title: "Quantum correlations in composite systems: a geometrical approach"
+  date: 2019-03-15
+  kind: Conference
+  venue: "Baby-Horizons in Mathematics, Będlewo"
+
+- title: "Topological quantum computers"
+  date: 2018-12-15
+  kind: Conference
+  venue: "3rd FOKA student conference in physics and optics, Wrocław"
+
+- title: "Symplectic and algebraic geometry in quantum entanglement"
+  date: 2018-05-15
+  kind: Conference
+  venue: "Oblicze student mathematics conference, Poznań"
+
+- title: "Symplectic and algebraic geometry in quantum entanglement on the example of linear entropy of pure L-qubit systems"
+  date: 2017-11-15
+  kind: Conference
+  venue: "16th National Session of Student Physics Clubs, Wrocław"
+
+- title: "p-adic numbers and adeles in physics"
+  date: 2017-10-15
+  kind: Conference
+  venue: "2nd FOKA student conference in physics and optics, Szklarska Poręba"
+
+- title: "Quantum entanglement and positive maps of operator algebras"
+  date: 2017-05-15
+  kind: Conference
+  venue: "Oblicze student mathematics conference, Poznań"
+
+- title: "Secrets of quantum compilers"
+  date: 2016-10-15
+  kind: Conference
+  venue: "1st FOKA student conference in physics and optics, Szklarska Poręba"
+
+- title: "Quantum mechanical aspects in the MEMS/NEMS technology"
+  date: 2016-05-15
+  kind: Conference
+  venue: "5th International Conference on Quantum Metrology, Poznań"
+
+- title: "Double quantum dots and artificial molecules in an optical nanoresonator"
+  date: 2014-09-15
+  kind: Conference
+  venue: "Toruńskie Spotkania z Fizyką, Toruń"

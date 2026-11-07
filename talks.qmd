@@ -1,0 +1,28 @@
+---
+format:
+  html:
+    html-math-method: plain
+title: "Talks"
+description: "Seminars, conference talks, posters and an interview since 2014. Recorded talks are listed first."
+listing:
+  - id: recorded
+    contents: data/talks.yml
+    template: _templates/talks-recorded.ejs
+    sort: "date desc"
+    date-format: "MMM YYYY"
+  - id: all-talks
+    contents: data/talks.yml
+    template: _templates/talks-all.ejs
+    sort: "date desc"
+    date-format: "MMM YYYY"
+---
+
+## Recorded
+
+::: {#recorded}
+:::
+
+## All talks and posters
+
+::: {#all-talks}
+:::
