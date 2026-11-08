@@ -1310,6 +1310,220 @@ main .os-summary p:last-child {
 
 .os-chart-line { fill: none; stroke: var(--os-accent); stroke-width: 1.8; }
 
+/* Part II, Figure 2: a bump smeared by the random circuit */
+
+.os-sm-bars {
+  grid-template-columns: repeat(20, minmax(0, 1fr));
+}
+
+.os-sm-bars .os-td-fill {
+  position: relative;
+  z-index: 1;
+  width: 9px;
+  border-radius: 3px 3px 0 0;
+}
+
+.os-sm-ghost {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 9px;
+  height: 0;
+  margin-left: -4.5px;
+  box-sizing: border-box;
+  border: 1px solid var(--os-faint);
+  border-bottom: 0;
+  border-radius: 3px 3px 0 0;
+  transition: height 0.25s ease;
+}
+
+.os-sm-bound {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 15px;
+  height: 0;
+  margin-left: -7.5px;
+  border-top: 2px solid var(--os-accent);
+  z-index: 2;
+  transition: bottom 0.25s ease;
+}
+
+.os-sm-bars .os-td-lab {
+  font-size: 0.64rem;
+  margin-top: 0.3rem;
+}
+
+@media (max-width: 575.98px) {
+  .os-sm-bars .os-td-bar:nth-child(even) .os-td-lab {
+    visibility: hidden;
+  }
+  .os-sm-bars .os-td-fill, .os-sm-ghost { width: 6px; }
+  .os-sm-ghost { margin-left: -3px; }
+}
+
+.os-sm-chart {
+  max-width: none;
+}
+
+.os-sm-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.7rem;
+  font-family: $font-family-monospace;
+  font-size: 0.78rem;
+  color: var(--os-muted);
+  cursor: pointer;
+}
+
+.os-sm-toggle input {
+  accent-color: var(--os-accent);
+  margin: 0;
+}
+
+.os-hk-side .os-td-new {
+  margin-top: 0.6rem;
+  margin-left: 0;
+}
+
+.os-td-new:disabled {
+  opacity: 0.45;
+  cursor: default;
+  text-decoration: none;
+}
+
+/* Universality post, Figure 1: angle buttons keep their case */
+
+.os-rc-sets button {
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: $font-family-sans-serif;
+  font-size: 0.86rem;
+  padding: 0.25rem 0.55rem;
+}
+
+/* Universality post, Figure 3: the test */
+
+.os-ck-palette {
+  max-width: none;
+  margin-top: 0;
+}
+
+.os-ck-palette button {
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: $font-family-sans-serif;
+  font-size: 0.92rem;
+  padding: 0.25rem 0.6rem;
+}
+
+.os-ck-palette button[aria-pressed="true"] {
+  color: var(--os-on-accent);
+  background: var(--os-accent);
+  border-color: var(--os-accent);
+}
+
+.os-ck-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 1rem 2.2rem;
+  align-items: start;
+  margin-top: 1rem;
+}
+
+@media (max-width: 575.98px) {
+  .os-ck-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.os-ck-table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-family: $font-family-monospace;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.os-ck-table caption {
+  caption-side: top;
+  padding: 0 0 0.35rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.02em;
+  color: var(--os-faint);
+  text-align: left;
+}
+
+.os-ck-table th,
+.os-ck-table td {
+  padding: 0.3rem 0.4rem;
+  border-bottom: 1px solid var(--os-rule);
+  text-align: right;
+  font-weight: 400;
+  color: var(--os-muted);
+}
+
+.os-ck-table thead th {
+  color: var(--os-faint);
+  font-size: 0.7rem;
+  border-bottom-color: var(--os-faint);
+}
+
+.os-ck-table th[scope="row"] {
+  text-align: left;
+}
+
+.os-ck-table td:first-of-type {
+  color: var(--os-ink);
+  font-weight: 500;
+}
+
+.os-ck-table tr.is-off td:first-of-type {
+  color: var(--os-div-neg);
+}
+
+.os-ck-chart {
+  max-width: none;
+  margin-top: 0;
+}
+
+.os-ck-bars {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.os-ck-bars .os-td-bar {
+  cursor: default;
+}
+
+.os-ck-bars .os-td-fill {
+  width: 18px;
+}
+
+.os-ck-bars .os-td-bar.is-one .os-td-fill {
+  background: var(--os-div-neg);
+}
+
+.os-ck-val {
+  display: block;
+  font-size: 0.66rem;
+  color: var(--os-faint);
+}
+
+.os-ck-orders {
+  max-width: none;
+  margin: 0.9rem 0 0;
+  font-family: $font-family-monospace;
+  font-size: 0.78rem;
+  color: var(--os-muted);
+  line-height: 1.6;
+}
+
+.os-ck-orders i {
+  color: var(--os-ink);
+}
+
 @media print {
   #quarto-header, #TOC, .nav-footer, .footer, .os-fig-controls, .os-td-sets, .os-td-new,
   .quarto-title-meta, .anchorjs-link, .quarto-color-scheme-toggle {

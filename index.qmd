@@ -73,6 +73,9 @@ The thesis studies the efficiency of universal gate sets: the length of circuits
 ::: {.os-page .os-band}
 ## News
 
+Nov 2026
+:   A blog post on the [universality of quantum gates](posts/universality-of-gates/index.qmd): why {*H*, *T*} generates every single-qubit operation, and how universality can be decided by a finite computation.
+
 Oct 2026
 :   A four-part introduction to the subject of the thesis on the blog, starting with [Spectral gaps, t-designs and ε-nets, I](posts/spectral-gaps-designs-nets/index.qmd).
 
