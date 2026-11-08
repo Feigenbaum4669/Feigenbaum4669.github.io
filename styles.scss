@@ -1403,6 +1403,16 @@ main .os-summary p:last-child {
   padding: 0.25rem 0.55rem;
 }
 
+/* Part I, Figure 3: the commutator chart in the side column */
+
+.os-cm-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 100 / 62;
+  margin-top: 0.8rem;
+}
+
 /* Universality post, Figure 2: the walk on the circle */
 
 .os-cw-grid {

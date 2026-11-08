@@ -5,7 +5,7 @@ toc: true
 toc-title: "Contents"
 ---
 
-My research lies between mathematical physics and quantum computing. Its main theme is the efficiency of universal gate sets: how the geometry of the unitary group limits what can be computed with circuits over a fixed set of gates, and at what cost. A pedagogical introduction to this theme, in four parts with interactive figures, is available on the blog, starting with [Spectral gaps, t-designs and ε-nets, I](posts/spectral-gaps-designs-nets/index.qmd); a further post explains when a gate set is [universal](posts/universality-of-gates/index.qmd) in the first place.
+My research lies between mathematical physics and quantum computing. Its main theme is the efficiency of universal gate sets: how the geometry of the unitary group limits what can be computed with circuits over a fixed set of gates, and at what cost. A pedagogical introduction to this theme, in four parts with interactive figures, is available on the blog, starting with [Spectral gaps, t-designs and ε-nets, I](posts/spectral-gaps-designs-nets/index.qmd); a further post explains when a gate set is [universal](posts/universality-of-gates/index.qmd) in the first place, and another relates the same ideas to the growth of [quantum complexity](posts/complexity-and-black-holes/index.qmd) in chaotic systems and black holes.
 
 ## PhD thesis
 

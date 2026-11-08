@@ -74,6 +74,9 @@ The thesis studies the efficiency of universal gate sets: the length of circuits
 ## News
 
 Nov 2026
+:   A blog post on [quantum complexity, random circuits and black holes](posts/complexity-and-black-holes/index.qmd): the conjectured growth, saturation and recurrence of complexity, its holographic origin, and how the ingredients of the thesis enter its proof for random circuits.
+
+Nov 2026
 :   A blog post on the [universality of quantum gates](posts/universality-of-gates/index.qmd): why {*H*, *T*} generates every single-qubit operation, and how universality can be decided by a finite computation.
 
 Oct 2026
