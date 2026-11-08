@@ -1403,7 +1403,24 @@ main .os-summary p:last-child {
   padding: 0.25rem 0.55rem;
 }
 
-/* Universality post, Figure 3: the test */
+/* Universality post, Figure 2: the walk on the circle */
+
+.os-cw-grid {
+  margin-top: 0.2rem;
+}
+
+.os-cw-plot,
+.os-cw-spec {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 0.6rem;
+}
+
+.os-cw-plot { aspect-ratio: 100 / 42; }
+.os-cw-spec { aspect-ratio: 100 / 30; margin-top: 0.2rem; }
+
+/* Universality post, Figure 5: the test */
 
 .os-ck-palette {
   max-width: none;
