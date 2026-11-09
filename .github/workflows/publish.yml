@@ -32,12 +32,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build the CV PDF
-        continue-on-error: true  # on failure the committed assets/cv.pdf is published
+      - name: Build the CV PDFs
+        continue-on-error: true  # on failure the committed assets/cv*.pdf are published
         run: |
           pip install playwright pyyaml
           python -m playwright install --with-deps chromium
-          python scripts/cv_pdf.py _site _site/assets/cv.pdf
+          python scripts/cv_pdf.py _site _site/assets
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

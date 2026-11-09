@@ -6,7 +6,7 @@ toc-title: "Contents"
 ---
 
 ::: {.os-more .os-download}
-[Download as PDF ↓](assets/cv.pdf)
+Download as PDF ↓ [Industry](assets/cv-industry.pdf) · [Academic](assets/cv-academic.pdf) · [Full](assets/cv.pdf)
 :::
 
 ## Education
