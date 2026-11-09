@@ -23,7 +23,9 @@ website:
   navbar:
     title: "Oskar Słowik"
     right:
-      - text: Research
+      - text: Home
+        href: index.qmd
+      - text: Work
         href: research.qmd
       - text: Talks
         href: talks.qmd

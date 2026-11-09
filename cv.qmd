@@ -1,6 +1,6 @@
 ---
 title: "Curriculum vitae"
-description: "Education, work, awards, service and teaching. Papers are on the Research page and talks on the Talks page."
+description: "Education, work, awards, service and teaching. Papers are on the Work page and talks on the Talks page."
 toc: true
 toc-title: "Contents"
 ---
@@ -12,7 +12,7 @@ Download as PDF ↓ [Industry](assets/cv-industry.pdf) · [Academic](assets/cv-a
 ## Education
 
 2026
-:   **PhD in Physics**, Center for Theoretical Physics, Polish Academy of Sciences\
+:   **PhD in Physics** (mathematical physics), Center for Theoretical Physics, Polish Academy of Sciences\
     [Thesis: [*Spectral gaps, t-designs and ε-nets in quantum computing*](https://www.cft.edu.pl/wp-content/uploads/2025/10/PhD_Thesis.pdf), defended 25 June 2026.]{.os-desc}
 
 2021
@@ -48,7 +48,7 @@ Download as PDF ↓ [Industry](assets/cv-industry.pdf) · [Academic](assets/cv-a
     [Software stack for an ion-trap quantum computer (IDUB project): integration of low-level hardware control (ARTIQ, Sinara) with higher-level quantum software.]{.os-desc}
 
 2023 – 2024
-:   **Quantum algorithms intern, then consultant**, Phasecraft, London
+:   **Quantum algorithms intern, then part-time consultant**, Phasecraft, London
 
 2020 – 2026
 :   **PhD researcher**, Quantum Mathematics Group, Center for Theoretical Physics PAS\
@@ -214,4 +214,4 @@ Languages
 
 ## Elsewhere
 
-Papers are listed on the [Research](research.qmd#publications) page and every talk on [Talks](talks.qmd). Contact: [osslowik@gmail.com](mailto:osslowik@gmail.com).
+Papers are listed on the [Work](research.qmd#publications) page and every talk on [Talks](talks.qmd). Contact: [osslowik@gmail.com](mailto:osslowik@gmail.com).

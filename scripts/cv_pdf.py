@@ -41,9 +41,9 @@ VARIANTS = {
         talks_since=2019),
     "industry": dict(
         file="cv-industry.pdf", label="Curriculum vitae · industry",
-        lede=("Quantum engineer with a PhD in physics. Quantum optimisation (QUBO, VQE), post-quantum "
-              "cryptography, readout-error mitigation and the control software of an ion-trap quantum "
-              "computer; Python, C++ and PyTorch."),
+        lede=("PhD in mathematical physics. Quantum optimisation (QUBO, VQE) and post-quantum cryptography "
+              "at the PwC Innovation Hub; earlier, transformer models for time series and the control "
+              "software of an ion-trap quantum computer. Python, C++, PyTorch."),
         order=["experience", "skills", "education", "pubs", "awards", "certificates"],
         min_year={"experience": 2021, "awards": 2021, "certificates": 2021},
         strip_desc=["education"], pub_kinds=["journal"], pubs_since=2020, pubs_compact=True,
@@ -164,14 +164,14 @@ def talks_html(since=0):
     return "".join(out)
 
 
-LEDE = ("PhD in physics, Center for Theoretical Physics, Polish Academy of Sciences (2026). "
+LEDE = ("PhD in physics (mathematical physics), Center for Theoretical Physics, Polish Academy of Sciences (2026). "
         "Quantum Engineer at the PwC Innovation Hub, San Francisco (remote).")
 
 HEADER = """
 <header class="cv">
   <div>
     <h1>Oskar Słowik</h1>
-    <p class="headline">Quantum computing researcher and engineer</p>
+    <p class="headline">Researcher and engineer: quantum computing, software and machine learning</p>
     <p class="lede">{lede}</p>
   </div>
   <ul>
