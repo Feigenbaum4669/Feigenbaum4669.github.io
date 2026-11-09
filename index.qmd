@@ -3,25 +3,18 @@ format:
   html:
     html-math-method: plain
 pagetitle: "Oskar Słowik"
-description: "Quantum computing researcher and engineer. PhD in physics; earlier degrees in mathematics, physics, computer science and mechatronics."
+description: "Quantum computing researcher and engineer. PhD in physics from the Center for Theoretical Physics PAS; quantum software at the PwC Innovation Hub."
 page-layout: full
 toc: false
-listing:
-  - id: selected-pubs
-    contents: data/publications.yml
-    template: _templates/pubs.ejs
-    include:
-      selected: true
-    sort: "date desc"
-    date-format: "YYYY"
 ---
 
 ```{=html}
 <div class="os-page">
 <section class="os-hero">
   <div class="os-hero-text">
-    <h1 class="os-name">Dr Oskar Słowik</h1>
-    <p class="os-lede">Quantum computing researcher and engineer, working on the mathematics of universal gate sets and on quantum software, error mitigation and post-quantum cryptography.</p>
+    <h1 class="os-name">Oskar Słowik</h1>
+    <p class="os-headline">Quantum computing researcher and engineer.</p>
+    <p class="os-lede">I work on the mathematics of quantum computation — how efficiently a fixed set of gates can approximate any operation, and what spectral gaps say about it — and I build quantum software: optimisation solvers, error mitigation and post-quantum cryptography tooling.</p>
     <dl class="os-facts">
       <dt>Now</dt>
       <dd>Quantum Engineer, PwC Innovation Hub, San Francisco (remote)</dd>
@@ -29,8 +22,8 @@ listing:
       <dd>Physics, <a href="https://www.cft.edu.pl/">Center for Theoretical Physics PAS</a>, 2026</dd>
       <dt>Before</dt>
       <dd><a href="https://phasecraft.io/">Phasecraft</a>, London · ion-trap quantum computer, Warsaw University of Technology · EuroHPC PL</dd>
-      <dt>Degrees</dt>
-      <dd>Two BSc, two BEng and two MSc in mathematics, physics, computer science and mechatronics</dd>
+      <dt>Trained in</dt>
+      <dd>Mathematics, theoretical physics, computer science and mechatronics (Wrocław, Warsaw)</dd>
     </dl>
     <ul class="os-elsewhere">
       <li><a href="https://github.com/Feigenbaum4669"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
@@ -54,7 +47,7 @@ listing:
       <span><b id="enet-N">4,676</b> states</span>
       <span>ε ≈ <b id="enet-eps">0.042</b> (trace distance)</span>
     </div>
-    <figcaption id="figure-1-caption"><span class="os-fig-label">Figure 1.</span>Single-qubit states reachable from |0⟩ by circuits of at most ℓ gates from {<i>H</i>, <i>T</i>}. They form an <i>ε</i>-net: every pure state lies within trace distance <i>ε</i> of one of them, and <i>ε</i> decreases as ℓ grows. Drag to rotate.</figcaption>
+    <figcaption id="figure-1-caption"><span class="os-fig-label">Figure 1.</span>Single-qubit states reachable from |0⟩ by circuits of at most ℓ gates from {<i>H</i>, <i>T</i>}. They form an <i>ε</i>-net: every pure state lies within trace distance <i>ε</i> of one of them, and <i>ε</i> decreases as ℓ grows. How fast it decreases, for this and any other gate set, is the subject of my thesis. Drag to rotate.</figcaption>
   </figure>
 </section>
 </div>
@@ -63,15 +56,66 @@ listing:
 ```
 
 ::: {.os-page .os-band}
-## Thesis
+## Selected work
 
-[*Spectral gaps, t-designs and ε-nets in quantum computing*](https://www.cft.edu.pl/wp-content/uploads/2025/10/PhD_Thesis.pdf), PhD thesis, Center for Theoretical Physics PAS, 2026.
+```{=html}
+<dl class="os-pubs os-work">
+<dt>2026</dt>
+<dd>
+  <a class="os-pub-title" href="https://www.cft.edu.pl/wp-content/uploads/2025/10/PhD_Thesis.pdf">Spectral gaps, <i>t</i>-designs and ε-nets in quantum computing</a>
+  <span class="os-pub-venue">PhD thesis, Center for Theoretical Physics PAS. How long must a circuit over a fixed gate set be to approximate every unitary to precision ε? Bounds in terms of spectral gaps at finite scales, which can be computed, with all constants explicit.</span>
+  <span class="os-links-row"><span class="os-tag">thesis</span><a href="https://www.cft.edu.pl/wp-content/uploads/2025/10/PhD_Thesis.pdf">PDF</a><a href="research.html#phd-thesis">Summary</a></span>
+</dd>
+<dd>
+  <a class="os-pub-title" href="https://doi.org/10.1103/vxx6-xtkz">Quantum circuit overhead</a>
+  <span class="os-pub-venue">With P. Dulian and A. Sawicki, <em>Phys. Rev. A</em> 114 (2026). A measure for comparing gate sets of the same size, with simple upper bounds by formulas and numerics; it shows that the T gate is a markedly suboptimal completion of the Clifford group.</span>
+  <span class="os-links-row"><span class="os-tag">paper</span><a href="https://doi.org/10.1103/vxx6-xtkz">Journal</a><a href="https://arxiv.org/abs/2505.00683">arXiv</a></span>
+</dd>
+<dt>2025</dt>
+<dd>
+  <a class="os-pub-title" href="https://doi.org/10.1088/1751-8121/ae0edc">Heat kernels on unitary groups, ε-nets and approximate <i>t</i>-designs</a>
+  <span class="os-pub-venue">With O. Reardon-Smith and A. Sawicki, <em>J. Phys. A</em> 58, 445301 (2025). Fundamental solutions of the heat equation give an improved relation between approximate unitary designs and ε-nets, and a Solovay–Kitaev-type theorem with better dependence on the design error.</span>
+  <span class="os-links-row"><span class="os-tag">paper</span><a href="https://doi.org/10.1088/1751-8121/ae0edc">Journal</a><a href="https://arxiv.org/abs/2503.08577">arXiv</a></span>
+</dd>
+<dd>
+  <span class="os-pub-title">PQC Quantum Lab, PwC Innovation Hub</span>
+  <span class="os-pub-venue">Project lead. Performance evaluation of post-quantum cryptographic primitives and TLS, software from proof of concept to production, and migration planning for enterprise systems; alongside quantum optimisation with QUBO and VQE solvers.</span>
+  <span class="os-links-row"><span class="os-tag">applied</span></span>
+</dd>
+<dt>2023 – 25</dt>
+<dd>
+  <span class="os-pub-title">Software stack of an ion-trap quantum computer</span>
+  <span class="os-pub-venue">Warsaw University of Technology. Integration of the low-level hardware control (ARTIQ, Sinara) with higher-level quantum software, from algorithms down to the ions.</span>
+  <span class="os-links-row"><span class="os-tag">engineering</span><a href="research.html#applied-work-and-software">Details</a></span>
+</dd>
+<dt>2021 – 25</dt>
+<dd>
+  <a class="os-pub-title" href="https://pypi.org/project/qrem/">QREM: readout-error mitigation for near-term devices</a>
+  <span class="os-pub-venue">A Python package for the characterisation and mitigation of readout noise, developed in the EuroHPC PL programme, and a paper on the efficient reconstruction, benchmarking and validation of cross-talk models (<em>Open Syst. Inf. Dyn.</em> 32, 2550019, 2025).</span>
+  <span class="os-links-row"><span class="os-tag">software</span><a href="https://pypi.org/project/qrem/">PyPI</a><a href="https://doi.org/10.1142/S1230161225500192">Journal</a><a href="https://arxiv.org/abs/2311.10661">arXiv</a></span>
+</dd>
+</dl>
+```
 
-The thesis studies the efficiency of universal gate sets: the length of circuits over a fixed set of gates needed to approximate every unitary to a given precision. It bounds this length in terms of the spectral gaps of the moment operators of the gate set, through a correspondence between approximate unitary *t*-designs and ε-nets, with all constants explicit or computable.
+::: {.os-more}
+[Research and all publications →](research.qmd)
+:::
 :::
 
 ::: {.os-page .os-band}
-## News
+## About
+
+::: {.os-bio}
+I am a researcher and engineer in quantum computing. I studied mathematics, theoretical physics, computer science and mechatronics in Wrocław and Warsaw, and received a PhD in physics from the Center for Theoretical Physics of the Polish Academy of Sciences in 2026, for work on the efficiency of universal gate sets.
+
+At the PwC Innovation Hub I work on applied research and development across quantum computing, artificial intelligence and post-quantum cryptography. Before that I worked at Phasecraft in London, contributed to the software stack of an ion-trap quantum computer at Warsaw University of Technology, and developed error characterisation and mitigation methods for near-term processors in the EuroHPC PL programme.
+
+I am a Qiskit Advocate and a long-standing member of QWorld and QPoland, and have taught quantum programming workshops since 2019. Expository notes on the mathematics of quantum computing are in preparation for the [blog](posts/index.qmd).
+:::
+:::
+
+::: {.os-page .os-band}
+## Recent
 
 Jun 2026
 :   Defended the PhD thesis [*Spectral gaps, t-designs and ε-nets in quantum computing*](https://www.cft.edu.pl/wp-content/uploads/2025/10/PhD_Thesis.pdf) at the Center for Theoretical Physics PAS.
@@ -87,75 +131,4 @@ Oct 2025
 
 2025
 :   Joined the PwC Innovation Hub, San Francisco (remote), as a Quantum Engineer.
-:::
-
-::: {.os-page .os-band}
-## About
-
-::: {.os-about}
-```{=html}
-<figure class="os-portrait">
-  <img src="assets/portrait.svg" width="600" height="720" alt="Placeholder portrait: a stylised silhouette.">
-</figure>
-```
-
-::: {.os-bio}
-I am a researcher and engineer in quantum computing. I studied mathematics, theoretical physics, computer science and mechatronics at the University of Wrocław, the University of Warsaw and Wrocław University of Science and Technology, and received a PhD in physics from the Center for Theoretical Physics of the Polish Academy of Sciences in 2026.
-
-At the PwC Innovation Hub I work on applied research and development at the intersection of quantum computing, artificial intelligence and post-quantum cryptography, including quantum optimisation with QUBO and VQE solvers and the PQC Quantum Lab, which I lead. Previously I worked at Phasecraft in London. I have also contributed to the software stack of an ion-trap quantum computer at Warsaw University of Technology, and to error characterisation and mitigation for near-term processors in the EuroHPC PL programme.
-
-I am a Qiskit Advocate and a long-standing member of QWorld and QPoland, and have taught quantum programming workshops since 2019. [Picks](picks.qmd) lists recommended videos on mathematics, physics and computing.
-:::
-:::
-:::
-
-::: {.os-page .os-band}
-## Research
-
-::: {.os-interests}
-::: {.os-interest}
-### Efficiency of gate sets
-The number of gates needed to approximate every unitary to precision ε, with explicit and computable constants.
-:::
-
-::: {.os-interest}
-### t-designs and ε-nets
-Relations between ensembles that reproduce the moments of the Haar measure and finite coverings of the unitary group.
-:::
-
-::: {.os-interest}
-### Hardware reliability
-Characterisation and mitigation of noise in near-term devices, including readout cross-talk.
-:::
-
-::: {.os-interest}
-### Quantum software stacks
-Software from quantum algorithms down to the control of ion-trap hardware with ARTIQ and Sinara.
-:::
-
-::: {.os-interest}
-### Error correction
-Efficient quantum error-correcting codes, including LDPC constructions.
-:::
-
-::: {.os-interest}
-### Post-quantum cryptography
-Performance evaluation of post-quantum primitives and TLS, and migration planning for enterprise systems.
-:::
-:::
-
-::: {.os-more}
-[Research overview →](research.qmd)
-:::
-:::
-
-::: {.os-page .os-band}
-## Selected papers
-
-::: {#selected-pubs}
-:::
-
-::: {.os-more}
-[All publications →](publications.qmd)
-:::
 :::

@@ -1,6 +1,6 @@
 ---
 title: "Curriculum vitae"
-description: "Education, work, awards, service and teaching. Papers and talks have their own pages."
+description: "Education, work, awards, service and teaching. Papers are on the Research page and talks on the Talks page."
 toc: true
 toc-title: "Contents"
 ---
@@ -210,4 +210,4 @@ Languages
 
 ## Elsewhere
 
-Papers are on the [Publications](publications.qmd) page and every talk is on [Talks](talks.qmd). Contact: [osslowik@gmail.com](mailto:osslowik@gmail.com).
+Papers are listed on the [Research](research.qmd#publications) page and every talk on [Talks](talks.qmd). Contact: [osslowik@gmail.com](mailto:osslowik@gmail.com).

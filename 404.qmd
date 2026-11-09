@@ -3,4 +3,4 @@ title: "Page not found"
 description: "The requested page does not exist."
 ---
 
-Return to the [home page](/), or see the [publications](/publications.html).
+Return to the [home page](/), or see the [research and publications](/research.html).

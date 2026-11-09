@@ -1,11 +1,36 @@
 ---
+format:
+  html:
+    html-math-method: plain
 title: "Research"
-description: "The efficiency of universal quantum gate sets, approximate unitary designs and ε-nets, and the reliability of near-term quantum hardware."
+description: "The efficiency of universal quantum gate sets, approximate unitary designs and ε-nets, the reliability of near-term hardware, applied work, and all publications."
 toc: true
 toc-title: "Contents"
+listing:
+  - id: journal
+    contents: data/publications.yml
+    template: _templates/pubs.ejs
+    include:
+      type: journal
+    sort: "date desc"
+    date-format: "YYYY"
+  - id: popular
+    contents: data/publications.yml
+    template: _templates/pubs.ejs
+    include:
+      type: popular
+    sort: "date desc"
+    date-format: "YYYY"
+  - id: thesis
+    contents: data/publications.yml
+    template: _templates/pubs.ejs
+    include:
+      type: thesis
+    sort: "date desc"
+    date-format: "YYYY"
 ---
 
-My research lies between mathematical physics and quantum computing. Its main theme is the efficiency of universal gate sets: how the geometry of the unitary group limits what can be computed with circuits over a fixed set of gates, and at what cost.
+My research lies between mathematical physics and quantum computing. Its main theme is the efficiency of universal gate sets: how the geometry of the unitary group limits what can be computed with circuits over a fixed set of gates, and at what cost. The answers come from spectral gaps, approximate unitary designs and ε-nets, and the emphasis throughout is on bounds whose constants are explicit or can be computed. A second, applied line of work concerns the software and the error models of actual quantum devices.
 
 ## PhD thesis
 
@@ -13,7 +38,7 @@ My research lies between mathematical physics and quantum computing. Its main th
 
 The Solovay–Kitaev theorem guarantees that every universal gate set closed under inverses approximates every unitary with circuits of polylogarithmic length, and some gate sets are known to achieve logarithmic length. The thesis bounds the efficiency of universal gate sets in terms of the spectral gaps of their moment operators, with an emphasis on gaps at finite scales, which can be computed numerically.
 
-Using a correspondence between δ-approximate *t*-designs and ε-nets based on heat kernels on the unitary group, the thesis derives a Solovay–Kitaev-type theorem with an improved dependence on δ and the same dependence on *t*. It gives a simple proof, with calculable constants, that the spectral gap decays at most polylogarithmically, and it introduces the *quantum circuit overhead*, a measure for comparing gate sets that admits simple upper bounds by formulas and numerics. Applied to random single-qubit gate sets, the Clifford+T gate set and the super-golden gates, these bounds show that the T gate is a markedly suboptimal completion of the Clifford group. All constants in the main results are explicit or computable.
+Using a correspondence between δ-approximate *t*-designs and ε-nets based on heat kernels on the unitary group, the thesis derives a Solovay–Kitaev-type theorem with an improved dependence on δ and the same dependence on *t*. It gives a simple proof, with calculable constants, that the spectral gap decays at most polylogarithmically, and it introduces the *quantum circuit overhead*, a measure for comparing gate sets that admits simple upper bounds by formulas and numerics. Applied to random single-qubit gate sets, the Clifford+T gate set and the super-golden gates, these bounds show that the T gate is a markedly suboptimal completion of the Clifford group.
 
 ## Research themes
 
@@ -27,14 +52,33 @@ Approximate unitary *t*-designs reproduce the first *t* moments of the Haar meas
 
 ### Reliability of near-term hardware
 
-Readout cross-talk is a major source of error in current quantum devices. Methods for the efficient reconstruction, benchmarking and validation of cross-talk models in readout noise are developed in [*Open Syst. Inf. Dyn.* 32, 2550019 (2025)](https://doi.org/10.1142/S1230161225500192) ([arXiv](https://arxiv.org/abs/2311.10661)).
+Readout cross-talk is a major source of error in current quantum devices. Methods for the efficient reconstruction, benchmarking and validation of cross-talk models in readout noise are developed in [*Open Syst. Inf. Dyn.* 32, 2550019 (2025)](https://doi.org/10.1142/S1230161225500192) ([arXiv](https://arxiv.org/abs/2311.10661)), and implemented in the [QREM](https://pypi.org/project/qrem/) Python package.
 
 ### Multipartite entanglement
 
 The earliest part of my work concerns entanglement classes under stochastic local operations and classical communication (SLOCC). Building on my BSc thesis in physics, [*Quantum* 4, 300 (2020)](https://quantum-journal.org/papers/q-2020-07-20-300/) ([arXiv](https://arxiv.org/abs/1912.00099)) shows how the symmetries of critical states determine the structure of SLOCC classes. The follow-up, based on my MSc thesis in physics, constructs locally maximally entangled states with arbitrary prescribed local symmetries ([*Quantum* 5, 450 (2021)](https://quantum-journal.org/papers/q-2021-05-01-450/); [arXiv](https://arxiv.org/abs/2011.04078)).
 
-## Applied work
+## Applied work and software
 
-At the PwC Innovation Hub I work on quantum optimisation, with QUBO and VQE solvers for problems such as portfolio optimisation and salvage management, and I lead the PQC Quantum Lab, which evaluates post-quantum cryptography at the level of primitives and TLS and supports migration planning.
+At the PwC Innovation Hub I work on quantum optimisation, with QUBO and VQE solvers for problems such as portfolio optimisation and salvage management, and I lead the PQC Quantum Lab, which evaluates post-quantum cryptography at the level of primitives and TLS and supports migration planning for enterprise systems.
 
-Earlier, at Warsaw University of Technology, I contributed to the software stack of an ion-trap quantum computer, connecting ARTIQ and Sinara hardware control to higher-level quantum software. In the EuroHPC PL programme I developed error characterisation and mitigation methods for near-term processors, including the [QREM](https://pypi.org/project/qrem/) Python package.
+Earlier, at Warsaw University of Technology, I contributed to the software stack of an ion-trap quantum computer, connecting ARTIQ and Sinara hardware control to higher-level quantum software; the architecture is described in a [paper](#publications) in *Elektronika* (2023). In the EuroHPC PL programme I developed error characterisation and mitigation methods for near-term processors, including the [QREM](https://pypi.org/project/qrem/) Python package.
+
+## Publications
+
+Full lists are also on [Google Scholar](https://scholar.google.com/citations?user=ZFtNZFEAAAAJ) and [arXiv](https://arxiv.org/search/?query=Oskar+Sowik&searchtype=author&abstracts=show&order=-announced_date_first&size=50). Free arXiv versions are linked where available.
+
+### Journal articles
+
+::: {#journal}
+:::
+
+### Popular science
+
+::: {#popular}
+:::
+
+### Thesis
+
+::: {#thesis}
+:::

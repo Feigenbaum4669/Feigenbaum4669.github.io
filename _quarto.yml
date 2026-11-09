@@ -3,7 +3,8 @@ project:
   output-dir: _site
   render:
     - "*.qmd"
-    - "!posts/"
+    - "posts/index.qmd"
+    - "!posts/*/"
   resources:
     - "assets/**"
 
@@ -20,18 +21,16 @@ website:
   draft-mode: gone
 
   navbar:
-    title: "Dr Oskar Słowik"
+    title: "Oskar Słowik"
     right:
       - text: Research
         href: research.qmd
-      - text: Publications
-        href: publications.qmd
       - text: Talks
         href: talks.qmd
       - text: CV
         href: cv.qmd
-      - text: Picks
-        href: picks.qmd
+      - text: Blog
+        href: posts/index.qmd
 
   page-footer:
     left: "© 2026 Oskar Słowik"

@@ -1,5 +1,4 @@
 ---
-draft: true
 format:
   html:
     html-math-method: plain
@@ -14,3 +13,5 @@ listing:
   date-format: "D MMM YYYY"
   feed: true
 ---
+
+The first notes are in preparation.
