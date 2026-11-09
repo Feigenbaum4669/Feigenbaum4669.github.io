@@ -27,6 +27,18 @@ jobs:
       - name: Render site
         run: quarto render
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the CV PDF
+        continue-on-error: true  # on failure the committed assets/cv.pdf is published
+        run: |
+          pip install playwright pyyaml
+          python -m playwright install --with-deps chromium
+          python scripts/cv_pdf.py _site _site/assets/cv.pdf
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

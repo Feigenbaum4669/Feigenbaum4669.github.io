@@ -5,6 +5,10 @@ toc: true
 toc-title: "Contents"
 ---
 
+::: {.os-more .os-download}
+[Download as PDF ↓](assets/cv.pdf)
+:::
+
 ## Education
 
 2026
