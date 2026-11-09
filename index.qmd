@@ -54,7 +54,7 @@ listing:
       <span><b id="enet-N">4,676</b> states</span>
       <span>ε ≈ <b id="enet-eps">0.042</b> (trace distance)</span>
     </div>
-    <figcaption id="figure-1-caption"><span class="os-fig-label">Figure 1.</span>Single-qubit states reachable from |0⟩ by circuits of at most ℓ gates from {<i>H</i>, <i>T</i>}. They form an <i>ε</i>-net: every pure state lies within trace distance <i>ε</i> of one of them, and <i>ε</i> decreases as ℓ grows. Drag to rotate. The mathematical background is explained in an <a href="posts/spectral-gaps-designs-nets/index.html">introductory blog post</a>.</figcaption>
+    <figcaption id="figure-1-caption"><span class="os-fig-label">Figure 1.</span>Single-qubit states reachable from |0⟩ by circuits of at most ℓ gates from {<i>H</i>, <i>T</i>}. They form an <i>ε</i>-net: every pure state lies within trace distance <i>ε</i> of one of them, and <i>ε</i> decreases as ℓ grows. Drag to rotate.</figcaption>
   </figure>
 </section>
 </div>
@@ -67,20 +67,11 @@ listing:
 
 [*Spectral gaps, t-designs and ε-nets in quantum computing*](https://www.cft.edu.pl/wp-content/uploads/2025/10/PhD_Thesis.pdf), PhD thesis, Center for Theoretical Physics PAS, 2026.
 
-The thesis studies the efficiency of universal gate sets: the length of circuits over a fixed set of gates needed to approximate every unitary to a given precision. It bounds this length in terms of the spectral gaps of the moment operators of the gate set, through a correspondence between approximate unitary *t*-designs and ε-nets, with all constants explicit or computable. A pedagogical introduction in four parts, with interactive figures, is available on the blog, starting with [Spectral gaps, t-designs and ε-nets, I](posts/spectral-gaps-designs-nets/index.qmd).
+The thesis studies the efficiency of universal gate sets: the length of circuits over a fixed set of gates needed to approximate every unitary to a given precision. It bounds this length in terms of the spectral gaps of the moment operators of the gate set, through a correspondence between approximate unitary *t*-designs and ε-nets, with all constants explicit or computable.
 :::
 
 ::: {.os-page .os-band}
 ## News
-
-Nov 2026
-:   A blog post on [quantum complexity, random circuits and black holes](posts/complexity-and-black-holes/index.qmd): the conjectured growth, saturation and recurrence of complexity, its holographic origin, and how the ingredients of the thesis enter its proof for random circuits.
-
-Nov 2026
-:   A blog post on the [universality of quantum gates](posts/universality-of-gates/index.qmd): why {*H*, *T*} generates every single-qubit operation, and how universality can be decided by a finite computation.
-
-Oct 2026
-:   A four-part introduction to the subject of the thesis on the blog, starting with [Spectral gaps, t-designs and ε-nets, I](posts/spectral-gaps-designs-nets/index.qmd).
 
 Jun 2026
 :   Defended the PhD thesis [*Spectral gaps, t-designs and ε-nets in quantum computing*](https://www.cft.edu.pl/wp-content/uploads/2025/10/PhD_Thesis.pdf) at the Center for Theoretical Physics PAS.
@@ -113,7 +104,7 @@ I am a researcher and engineer in quantum computing. I studied mathematics, theo
 
 At the PwC Innovation Hub I work on applied research and development at the intersection of quantum computing, artificial intelligence and post-quantum cryptography, including quantum optimisation with QUBO and VQE solvers and the PQC Quantum Lab, which I lead. Previously I worked at Phasecraft in London. I have also contributed to the software stack of an ion-trap quantum computer at Warsaw University of Technology, and to error characterisation and mitigation for near-term processors in the EuroHPC PL programme.
 
-I am a Qiskit Advocate and a long-standing member of QWorld and QPoland, and have taught quantum programming workshops since 2019. The [blog](posts/index.qmd) contains expository notes, and [Picks](picks.qmd) lists recommended videos on mathematics, physics and computing.
+I am a Qiskit Advocate and a long-standing member of QWorld and QPoland, and have taught quantum programming workshops since 2019. [Picks](picks.qmd) lists recommended videos on mathematics, physics and computing.
 :::
 :::
 :::

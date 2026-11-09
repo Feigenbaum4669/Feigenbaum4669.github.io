@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - "*.qmd"
+    - "!posts/"
   resources:
     - "assets/**"
 
@@ -14,6 +17,7 @@ website:
   page-navigation: false
   back-to-top-navigation: false
   search: false
+  draft-mode: gone
 
   navbar:
     title: "Dr Oskar Słowik"
@@ -26,8 +30,6 @@ website:
         href: talks.qmd
       - text: CV
         href: cv.qmd
-      - text: Blog
-        href: posts/index.qmd
       - text: Picks
         href: picks.qmd
 
