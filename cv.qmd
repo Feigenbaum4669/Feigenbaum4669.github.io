@@ -40,8 +40,11 @@ Download as PDF ↓ [Industry](assets/cv-industry.pdf) · [Academic](assets/cv-a
 ## Experience
 
 2025 – now
-:   **Quantum Engineer**, PwC Innovation Hub, San Francisco (remote)\
-    [Applied R&D across quantum computing, AI and post-quantum cryptography. Quantum optimisation with QUBO and VQE solvers for portfolio optimisation and salvage management. Lead of the PQC Quantum Lab project: performance evaluation at the level of primitives and TLS, agentic AI tooling, and software from proof of concept to production. Technical publications, research roadmaps and PQC readiness work with the Cybersecurity, Risk & Regulatory team.]{.os-desc}
+:   **Senior Quantum Engineer**, PwC (contract, remote)\
+    [Research and development within the PwC US Commercial Technology & Innovation Office, in quantum technologies and artificial intelligence: methods, prototypes and software that bridge research and commercial deployment for enterprise applications.]{.os-desc}
+
+2024 – 2026
+:   **Research assistant**, Center for Theoretical Physics PAS
 
 2023 – 2025
 :   **Contractor, ion-trap quantum computing**, Warsaw University of Technology\
@@ -50,21 +53,21 @@ Download as PDF ↓ [Industry](assets/cv-industry.pdf) · [Academic](assets/cv-a
 2023 – 2024
 :   **Quantum algorithms intern, then part-time consultant**, Phasecraft, London
 
-2020 – 2026
-:   **PhD researcher**, Quantum Mathematics Group, Center for Theoretical Physics PAS\
-    [Efficiency of universal gate sets, t-designs and ε-nets. Separate project on efficient quantum error-correcting codes, funded through the 2024 CTP PAS Competition for Young Scientists.]{.os-desc}
-
 2021 – 2023
 :   **Machine learning engineer**, Morai (remote)\
     [Transformer models for multivariate time series. Before that, as a research intern in 2021, Polish-language NLP with DeepSpeed and Megatron.]{.os-desc}
 
-2021 – 2022
+2021
 :   **Quantum software engineer**, EuroHPC PL programme, Center for Theoretical Physics PAS\
     [Error characterisation and mitigation for near-term quantum processors, including the [QREM](https://pypi.org/project/qrem/) Python package.]{.os-desc}
 
+2020 – 2025
+:   **PhD student in mathematical physics**, Quantum Mathematics Group, Center for Theoretical Physics PAS\
+    [Efficiency of universal gate sets, t-designs and ε-nets. Separate project on efficient quantum error-correcting codes, funded by a microgrant from the CTP PAS Competition for Young Scientists.]{.os-desc}
+
 2020
 :   **Project student**, Theory of Quantum Computing Group, Center for Theoretical Physics PAS\
-    [Project *Near-term quantum computers: challenges, optimal implementations and applications*.]{.os-desc}
+    [Project *Quantum computers in the nearest future: challenges, optimal implementations and practical applications* (TEAM-NET).]{.os-desc}
 
 2017 – 2020
 :   **Trainee researcher**, Center for Theoretical Physics PAS\
@@ -72,7 +75,7 @@ Download as PDF ↓ [Industry](assets/cv-industry.pdf) · [Academic](assets/cv-a
 
 2017
 :   **Trainee**, Mathematical Institute, University of Münster\
-    [*p*-adic quantum mechanics.]{.os-desc}
+    [*p*-adic and adelic quantum mechanics.]{.os-desc}
 
 2016
 :   **Trainee**, Center for Theoretical Physics PAS\
@@ -84,11 +87,11 @@ Download as PDF ↓ [Industry](assets/cv-industry.pdf) · [Academic](assets/cv-a
 
 ## Awards
 
-2024
-:   Awardee, Competition for Young Scientists at CTP PAS, for a project on efficient quantum error-correcting codes
+2025
+:   Microgrant, Competition for Young Scientists at CTP PAS, for a project on efficient quantum error-correcting codes
 
 2021
-:   [IBM Quantum Challenge 2021](https://www.credly.com/badges/3056b657-ffea-4431-82fd-5642d0266393), advanced achievement, 1st place
+:   [IBM Quantum Challenge 2021](https://www.credly.com/badges/3056b657-ffea-4431-82fd-5642d0266393), advanced achievement: best score (shared)
 
 2018 – 2019
 :   Rector's Scholarship for the best students, University of Warsaw
@@ -97,7 +100,7 @@ Download as PDF ↓ [Industry](assets/cv-industry.pdf) · [Academic](assets/cv-a
 :   Rector's Scholarships for the best students, Wrocław University of Science and Technology
 
 2012
-:   Finalist, 61st Polish Physics Olympiad and 58th Polish Chemistry Olympiad
+:   Finalist, 61st Polish Physics Olympiad (3rd nationwide after the regional round) and 58th Polish Chemistry Olympiad (11th nationwide after the regional round)
 
 ## Certificates
 
@@ -117,10 +120,10 @@ Download as PDF ↓ [Industry](assets/cv-industry.pdf) · [Academic](assets/cv-a
 2022 – 2025
 :   Member and secretary, Scientific Council of CTP PAS
 
-2022 – 2024
+2022 – 2025
 :   Co-coordinator of QPoland and QResearch, QWorld
 
-2022 – 2023
+2022 – 2025
 :   Board member, QWorld
 
 2021 – now
@@ -132,7 +135,7 @@ Download as PDF ↓ [Industry](assets/cv-industry.pdf) · [Academic](assets/cv-a
 2019 – 2020
 :   Member, Council of the Faculty of Mathematics, Informatics and Mechanics, University of Warsaw
 
-2019 – now
+2019 – 2025
 :   Member, QWorld and QPoland
 
 2016 – 2018

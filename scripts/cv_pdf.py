@@ -38,12 +38,15 @@ VARIANTS = {
         file="cv-academic.pdf", label="Curriculum vitae · academic",
         order=["education", "experience", "pubs", "talks", "awards", "service", "refereeing",
                "teaching", "skills"],
-        talks_since=2019),
+        min_year={"experience": 2021, "awards": 2021},
+        keep_rows={"service": ["Scientific Council", "Board member"]},
+        talk_kinds=["PhD defence", "Invited", "Conference", "Poster"], talks_since=2021,
+        talks_heading="Selected talks and posters"),
     "industry": dict(
         file="cv-industry.pdf", label="Curriculum vitae · industry",
-        lede=("PhD in mathematical physics. Quantum optimisation (QUBO, VQE) and post-quantum cryptography "
-              "at the PwC Innovation Hub; earlier, transformer models for time series and the control "
-              "software of an ion-trap quantum computer. Python, C++, PyTorch."),
+        lede=("PhD in mathematical physics. Research and development in quantum technologies and AI at PwC; "
+              "earlier, transformer models for time series and the control software of an ion-trap quantum "
+              "computer. Python, C++, PyTorch."),
         order=["experience", "skills", "education", "pubs", "awards", "certificates"],
         min_year={"experience": 2021, "awards": 2021, "certificates": 2021},
         strip_desc=["education"], pub_kinds=["journal"], pubs_since=2020, pubs_compact=True,
@@ -68,7 +71,7 @@ strong { font-weight: 600; }
 header.cv { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8mm;
             align-items: end; padding-bottom: 4.5mm; border-bottom: 0.6pt solid var(--ink); }
 header.cv h1 { font-weight: 300; font-size: 30pt; line-height: 1; letter-spacing: -0.03em; margin: 0 0 2.2mm; }
-header.cv .headline { font-size: 11.5pt; font-weight: 500; margin: 0; }
+header.cv .headline { font-size: 10.4pt; font-weight: 500; margin: 0; }
 header.cv .lede { font-style: italic; color: var(--muted); font-size: 9.6pt; margin: 1.2mm 0 0; max-width: 112mm; }
 header.cv ul { list-style: none; margin: 0; padding: 0; text-align: right;
                font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 7.4pt; line-height: 1.75; letter-spacing: 0.01em; }
@@ -144,11 +147,11 @@ def publications_html(kinds=("journal", "popular"), since=0, compact=False, head
     return f"<section><h2>{heading}</h2>" + "".join(out) + "</section>"
 
 
-def talks_html(since=0):
+def talks_html(since=0, kinds=TALK_KINDS, heading="Talks and posters"):
     items = yaml.safe_load((ROOT / "data" / "talks.yml").read_text(encoding="utf-8"))
-    rows = sorted((i for i in items if i.get("kind") in TALK_KINDS and int(str(i["date"])[:4]) >= since),
+    rows = sorted((i for i in items if i.get("kind") in kinds and int(str(i["date"])[:4]) >= since),
                   key=lambda i: str(i["date"]), reverse=True)
-    out = ["<section><h2>Talks and posters</h2><dl>"]
+    out = [f"<section><h2>{heading}</h2><dl>"]
     prev = None
     for i in rows:
         year = str(i["date"])[:4]
@@ -165,7 +168,7 @@ def talks_html(since=0):
 
 
 LEDE = ("PhD in physics (mathematical physics), Center for Theoretical Physics, Polish Academy of Sciences (2026). "
-        "Quantum Engineer at the PwC Innovation Hub, San Francisco (remote).")
+        "Senior Quantum Engineer at PwC.")
 
 HEADER = """
 <header class="cv">
@@ -179,10 +182,21 @@ HEADER = """
     <li><a href="https://feigenbaum4669.github.io">feigenbaum4669.github.io</a></li>
     <li><a href="https://github.com/Feigenbaum4669">github.com/Feigenbaum4669</a></li>
     <li><a href="https://scholar.google.com/citations?user=ZFtNZFEAAAAJ">Google Scholar</a> ·
-        <a href="https://www.linkedin.com/in/oskar-s%C5%82owik-416b21111/">LinkedIn</a></li>
+        <a href="https://www.linkedin.com/in/oskar-s%C5%82owik-phd-416b21111/">LinkedIn</a></li>
   </ul>
 </header>
 """
+
+# keep_rows: only the entries containing one of the given phrases survive
+KEEP_ROWS = """() => document.querySelectorAll('section[data-keep] dl').forEach(dl => {
+  const keep = dl.closest('section').dataset.keep.split('|');
+  [...dl.children].forEach(el => {
+    if (el.tagName === 'DD' && !keep.some(k => el.textContent.includes(k))) el.remove();
+  });
+  [...dl.children].forEach(el => {
+    if (el.tagName === 'DT' && !(el.nextElementSibling && el.nextElementSibling.tagName === 'DD')) el.remove();
+  });
+})"""
 
 YEARS_INTO_ROWS = """() => document.querySelectorAll('dl > dt').forEach(dt => {
   const dd = dt.nextElementSibling;
@@ -255,13 +269,17 @@ async def build(site_dir, out_dir, context_hook=None, variants=None):
                     return publications_html(v.get("pub_kinds", ("journal", "popular")), v.get("pubs_since", 0),
                                              v.get("pubs_compact", False), v.get("pubs_heading", "Publications"))
                 if i == "talks":
-                    return talks_html(v.get("talks_since", 0))
+                    return talks_html(v.get("talks_since", 0), set(v.get("talk_kinds", TALK_KINDS)),
+                                      v.get("talks_heading", "Talks and posters"))
                 h, body = sec[i]
                 cls = ' class="skills"' if i == "skills" else ""
                 # links into the site were made absolute file:// paths; send them to the website
                 body = body.replace(site_dir.as_uri() + "/", SITE_URL + "/")
                 attrs = f' data-min-year="{v["min_year"][i]}"' if i in v.get("min_year", {}) else ""
                 attrs += ' class="no-desc"' if i in v.get("strip_desc", []) else ""
+                if i in v.get("keep_rows", {}):
+                    attrs += ' data-keep="' + "|".join(v["keep_rows"][i]) + '"'
+
                 return f"<section{attrs}><h2>{esc(h)}</h2><dl{cls}>{body}</dl></section>"
 
             doc = (f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Oskar Słowik — CV</title>'
@@ -274,6 +292,7 @@ async def build(site_dir, out_dir, context_hook=None, variants=None):
             await pg.set_content(doc, wait_until="networkidle")
             await pg.evaluate("document.fonts.ready")
             await pg.evaluate(FILTER_ROWS)
+            await pg.evaluate(KEEP_ROWS)
             await pg.evaluate(YEARS_INTO_ROWS)
             await pg.evaluate(KEEP_HEADINGS)
             footer = ('<div style="width:100%;padding:0 17mm;font-family:monospace;font-size:7px;color:#80839a;'

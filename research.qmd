@@ -3,7 +3,7 @@ format:
   html:
     html-math-method: plain
 title: "Work"
-description: "Current work in quantum computing and post-quantum cryptography, research in the mathematics of quantum computation, past projects in quantum software and machine learning, and all publications."
+description: "Current work in quantum technologies and AI, research in the mathematics of quantum computation, past projects in quantum software and machine learning, and all publications."
 toc: true
 toc-title: "Contents"
 listing:
@@ -34,7 +34,7 @@ My work spans quantum computing, software engineering and machine learning. Most
 
 ## Current work
 
-At the PwC Innovation Hub I work on applied research and development in quantum computing, artificial intelligence and post-quantum cryptography. On the quantum side this means optimisation with QUBO and VQE solvers, for problems such as portfolio optimisation and salvage management. I also lead the PQC Quantum Lab, which evaluates post-quantum cryptography at the level of primitives and TLS, takes software from proof of concept to production and supports migration planning for enterprise systems.
+At PwC I do research and development within the US Commercial Technology & Innovation Office, in quantum technologies and artificial intelligence: methods, prototypes and software that bridge research and commercial deployment for enterprise applications.
 
 ## Research
 
@@ -64,7 +64,7 @@ My earliest work concerned entanglement classes under stochastic local operation
 
 *Ion-trap quantum computer* (2023–2025). At Warsaw University of Technology I contributed to the software stack of an ion-trap quantum computer, connecting ARTIQ and Sinara hardware control to higher-level quantum software; the architecture is described in a [paper](#publications) in *Elektronika* (2023).
 
-*Readout noise* (2021–2025). In the EuroHPC PL programme I worked on the characterisation and mitigation of readout errors in near-term processors. The methods for reconstructing, benchmarking and validating cross-talk models of readout noise are published in [*Open Syst. Inf. Dyn.* 32, 2550019 (2025)](https://doi.org/10.1142/S1230161225500192) ([arXiv](https://arxiv.org/abs/2311.10661)) and implemented in the [QREM](https://pypi.org/project/qrem/) Python package.
+*Readout noise* (2021). In the EuroHPC PL programme I worked on the characterisation and mitigation of readout errors in near-term processors. The methods for reconstructing, benchmarking and validating cross-talk models of readout noise are published in [*Open Syst. Inf. Dyn.* 32, 2550019 (2025)](https://doi.org/10.1142/S1230161225500192) ([arXiv](https://arxiv.org/abs/2311.10661)) and implemented in the [QREM](https://pypi.org/project/qrem/) Python package.
 
 *Machine learning* (2021–2023). At Morai I built transformer models for multivariate time series, after an internship on Polish-language NLP with DeepSpeed and Megatron.
 
