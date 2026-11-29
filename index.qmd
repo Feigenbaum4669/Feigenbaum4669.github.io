@@ -41,18 +41,25 @@ toc: false
 
   <figure class="os-fig" id="figure-1">
     <div class="os-fig-stage">
-      <canvas id="enet-canvas" role="img" aria-label="Points on the Bloch sphere: the single-qubit states reachable from |0⟩ with at most ℓ gates from H and T. Drag to rotate."></canvas>
+      <canvas id="enet-canvas" role="img" aria-label="Points on the Bloch sphere: the single-qubit states reachable from |0⟩ with at most ℓ gates from H and T. Drag to rotate; click to choose a target state."></canvas>
     </div>
     <div class="os-fig-controls">
       <label for="enet-L">ℓ</label>
       <input type="range" id="enet-L" min="0" max="33" step="1" value="26" aria-describedby="figure-1-caption">
       <output id="enet-Lv" for="enet-L">26</output>
     </div>
+    <div class="os-fig-controls">
+      <label for="enet-e">ε</label>
+      <input type="range" id="enet-e" min="0.02" max="0.30" step="0.01" value="0.10" aria-describedby="figure-1-caption">
+      <output id="enet-ev" for="enet-e">0.10</output>
+    </div>
     <div class="os-fig-readout" aria-live="polite">
       <span><b id="enet-N">4,676</b> states</span>
-      <span>ε ≈ <b id="enet-eps">0.042</b> (trace distance)</span>
+      <span>covering radius <b id="enet-eps">0.042</b></span>
+      <span><button type="button" class="os-td-new" id="enet-target">New target</button><button type="button" class="os-td-new" id="enet-clear">Clear</button></span>
     </div>
-    <figcaption id="figure-1-caption"><span class="os-fig-label">Figure 1.</span>Single-qubit states reachable from |0⟩ by circuits of at most ℓ gates from {<i>H</i>, <i>T</i>}. They form an <i>ε</i>-net: every pure state lies within trace distance <i>ε</i> of one of them, and <i>ε</i> decreases as ℓ grows. How fast it decreases, for this and any other gate set, is the subject of my thesis. Drag to rotate.</figcaption>
+    <p class="os-fig-hit" id="enet-hitrow"><span id="enet-hit"></span></p>
+    <figcaption id="figure-1-caption"><span class="os-fig-label">Figure 1.</span>States of one qubit reachable from |0⟩ by circuits of at most ℓ gates from {<i>H</i>, <i>T</i>}. They form a net whose covering radius, in trace distance, shrinks as ℓ grows; how fast, for this and any other gate set, is the subject of my thesis. Click the sphere, or press <i>New target</i>, to choose a state: ℓ then grows until a point lands within ε of it, and the shortest circuit reaching that point is drawn, <i>H</i> steps in black (half-turns about the tilted axis) and <i>T</i> steps in orange (eighth-turns about <i>z</i>). Drag to rotate.</figcaption>
   </figure>
 </section>
 </div>
