@@ -558,7 +558,8 @@ main dl.os-history > dd > span {
 /* ---------- Home: Figure 1 ---------- */
 
 .os-fig-hit {
-  margin: 0.45rem 0 0;
+  margin-top: 0.45rem;
+  margin-bottom: 0;
   font-family: $font-family-monospace;
   font-size: 0.74rem;
   line-height: 1.5;
@@ -569,6 +570,62 @@ main dl.os-history > dd > span {
 
 .os-fig-readout .os-td-new + .os-td-new {
   margin-left: 0.9rem;
+}
+
+/* The circuit that reaches the target, as a row of gates; wraps like a long formula */
+
+.os-circuit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: 0.4rem;
+  margin-top: 0.55rem;
+  margin-bottom: 0;
+  font-family: $font-family-monospace;
+  font-size: 0.74rem;
+  color: var(--os-muted);
+}
+
+.os-circ-ket {
+  font-family: $font-family-sans-serif;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: var(--os-faint);
+  margin-right: 0.15rem;
+}
+
+.os-circ-ket:last-child {
+  margin-left: 0.15rem;
+}
+
+.os-gate {
+  display: inline-block;
+  min-width: 1.35rem;
+  padding: 0 0.1rem;
+  text-align: center;
+  line-height: 1.35rem;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  background: var(--os-paper);
+  position: relative;
+  margin-right: 0.55rem;
+}
+
+.os-gate::after {
+  content: "";
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  width: 0.55rem;
+  border-top: 1px solid var(--os-rule);
+}
+
+.os-gate-h {
+  color: var(--os-ink);
+}
+
+.os-gate-t {
+  color: var(--os-div-neg);
 }
 
 .os-fig {
@@ -597,6 +654,8 @@ main dl.os-history > dd > span {
 
 .os-fig-controls,
 .os-fig-readout,
+.os-fig-hit,
+.os-circuit,
 .os-fig figcaption {
   max-width: 31rem;
   margin-inline: auto;

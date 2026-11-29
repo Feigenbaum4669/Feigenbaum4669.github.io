@@ -34,6 +34,7 @@
   var btnClear = document.getElementById("enet-clear");
   var outHit = document.getElementById("enet-hit");
   var hitRow = document.getElementById("enet-hitrow");
+  var circuitEl = document.getElementById("enet-circuit");
 
   var LMAX = 33;
   var EPS = ["1.000", "0.924", "0.916", "0.824", "0.707", "0.558", "0.401", "0.401",
@@ -344,13 +345,35 @@
     if (outN) outN.textContent = upTo[L].toLocaleString("en-US");
     if (outE) outE.textContent = EPS[L];
     if (outEv) outEv.textContent = eps.toFixed(2);
-    if (hitRow) hitRow.style.display = target ? "" : "none";
-    if (outHit && target) {
-      var cl = coveringLength(eps);
-      var cov = cl < 0 ? "beyond ℓ = " + LMAX : "ℓ(S, ε) = " + cl;
-      if (hit < 0) outHit.textContent = "no point within ε of the target up to ℓ = " + LMAX;
-      else if (L < hitL) outHit.textContent = "ball empty at ℓ = " + L + "; first hit at ℓ = " + hitL + " · every state is hit by " + cov;
-      else outHit.textContent = "first hit at ℓ = " + hitL + ", circuit " + circuitWord() + " · every state is hit by " + cov;
+    if (outHit) {
+      if (!target) {
+        outHit.textContent = "Click anywhere on the sphere to pick a target state, and watch a circuit reach it.";
+      } else {
+        var cl = coveringLength(eps);
+        var cov = cl < 0 ? "beyond ℓ = " + LMAX : "ℓ(S, ε) = " + cl;
+        if (hit < 0) outHit.textContent = "No point within ε of the target up to ℓ = " + LMAX + ". Raise ε.";
+        else if (L < hitL) outHit.textContent = "The ball is still empty at ℓ = " + L + "; the first hit comes at ℓ = " + hitL + ". Every state is hit by " + cov + ".";
+        else {
+          var dot = xs[hit] * target[0] + ys[hit] * target[1] + zs[hit] * target[2];
+          var dist = Math.sqrt(Math.max(0, (1 - dot) / 2));
+          outHit.textContent = "Hit at ℓ = " + hitL + ", at trace distance " + dist.toFixed(3) + " from the target. Every state is hit by " + cov + ".";
+        }
+      }
+    }
+    if (circuitEl) {
+      while (circuitEl.firstChild) circuitEl.removeChild(circuitEl.firstChild);
+      var show = target && hit >= 0 && L >= hitL && path.length > 1;
+      circuitEl.style.display = show ? "" : "none";
+      if (show) {
+        var k0 = document.createElement("span"); k0.className = "os-circ-ket"; k0.textContent = "|0⟩"; circuitEl.appendChild(k0);
+        for (var q = 1; q < path.length; q++) {
+          var g = document.createElement("span");
+          g.className = "os-gate " + (path[q].g === 0 ? "os-gate-h" : "os-gate-t");
+          g.textContent = path[q].g === 0 ? "H" : "T";
+          circuitEl.appendChild(g);
+        }
+        var k1 = document.createElement("span"); k1.className = "os-circ-ket"; k1.textContent = "≈ target"; circuitEl.appendChild(k1);
+      }
     }
   }
 

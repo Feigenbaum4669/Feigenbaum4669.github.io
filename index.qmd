@@ -59,7 +59,8 @@ toc: false
       <span><button type="button" class="os-td-new" id="enet-target">New target</button><button type="button" class="os-td-new" id="enet-clear">Clear</button></span>
     </div>
     <p class="os-fig-hit" id="enet-hitrow"><span id="enet-hit"></span></p>
-    <figcaption id="figure-1-caption"><span class="os-fig-label">Figure 1.</span>States of one qubit reachable from |0⟩ by circuits of at most ℓ gates from {<i>H</i>, <i>T</i>}. They form a net whose covering radius, in trace distance, shrinks as ℓ grows; how fast, for this and any other gate set, is the subject of my thesis. Click the sphere, or press <i>New target</i>, to choose a state: ℓ then grows until a point lands within ε of it, and the shortest circuit reaching that point is drawn, <i>H</i> steps in black (half-turns about the tilted axis) and <i>T</i> steps in orange (eighth-turns about <i>z</i>). Drag to rotate.</figcaption>
+    <div class="os-circuit" id="enet-circuit" aria-label="The circuit, as a row of gates applied in order"></div>
+    <figcaption id="figure-1-caption"><span class="os-fig-label">Figure 1.</span>States of one qubit reachable from |0⟩ by circuits of at most ℓ gates from {<i>H</i>, <i>T</i>}. They form a net whose covering radius, in trace distance, shrinks as ℓ grows; how fast, for this and any other gate set, is the subject of my thesis. Once a target state is chosen, ℓ grows until a point lands within ε of it, and the shortest circuit reaching that point is drawn, <i>H</i> steps in black (half-turns about the tilted axis) and <i>T</i> steps in orange (eighth-turns about <i>z</i>). Drag to rotate.</figcaption>
   </figure>
 </section>
 </div>
