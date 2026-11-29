@@ -628,6 +628,38 @@ main dl.os-history > dd > span {
   color: var(--os-div-neg);
 }
 
+/* while the state travels along a gate's arc, that gate's box is filled */
+
+.os-gate-h.is-live {
+  background: var(--os-ink);
+  color: var(--os-paper);
+}
+
+.os-gate-t.is-live {
+  background: var(--os-div-neg);
+  color: var(--os-paper);
+}
+
+/* ---------- Home: the hero rises into place ---------- */
+
+@keyframes os-rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .os-hero-text > * {
+    animation: os-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .os-hero-text > :nth-child(2) { animation-delay: 70ms; }
+  .os-hero-text > :nth-child(3) { animation-delay: 140ms; }
+  .os-hero-text > :nth-child(4) { animation-delay: 210ms; }
+  .os-hero-text > :nth-child(5) { animation-delay: 280ms; }
+  .os-hero > .os-fig {
+    animation: os-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 160ms both;
+  }
+}
+
 .os-fig {
   margin: 0;
 }

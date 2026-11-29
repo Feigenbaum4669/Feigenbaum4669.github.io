@@ -106,7 +106,8 @@
       faint: cs.getPropertyValue("--os-faint").trim() || "#80839a",
       ink: cs.getPropertyValue("--os-ink").trim() || "#14151c",
       hot: cs.getPropertyValue("--os-div-neg").trim() || "#a8491c",
-      paper: cs.getPropertyValue("--os-paper").trim() || "#fbfbfd"
+      paper: cs.getPropertyValue("--os-paper").trim() || "#fbfbfd",
+      surface: cs.getPropertyValue("--os-surface").trim() || "#f1f2f7"
     };
   }
 
@@ -118,6 +119,9 @@
   var hitL = -1;          // its depth: the first L at which the ball is hit
   var path = [];          // [{p: [x,y,z], g: gate}] from |0> to the hit point, g = gate applied to reach p
   var pathShown = 0;      // fraction of the path drawn (animated)
+  var bloomL = -1, bloomT0 = 0;   // the level whose points are being born, and when
+  var pulseT0 = 0;                // when the ball was hit (ring pulse)
+  var now = 0;                    // timestamp of the frame being drawn
   var HAX = [R2, 0, R2];  // axis of the H rotation
 
   function rot(p, n, ang) { // Rodrigues: rotate p about unit axis n by ang
@@ -179,13 +183,13 @@
     return { x: c + R * xr, y: c - R * (yr * sp + p[2] * cp), depth: -(yr * cp - p[2] * sp) };
   }
 
-  function strokeCurve(pts, c, R, cy, sy, cp, sp, color, width, dash) {
+  function strokeCurve(pts, c, R, cy, sy, cp, sp, color, width, dash, alpha) {
     // draws a polyline on the sphere, the far parts faded
     ctx.lineWidth = width;
     ctx.strokeStyle = color;
     ctx.setLineDash(dash || []);
     for (var pass = 0; pass < 2; pass++) {
-      ctx.globalAlpha = pass === 0 ? 0.28 : 1;
+      ctx.globalAlpha = (pass === 0 ? 0.28 : 1) * (alpha === undefined ? 1 : alpha);
       ctx.beginPath();
       var open = false;
       for (var i = 0; i < pts.length; i++) {
@@ -209,6 +213,16 @@
 
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, size, size);
+    now = performance.now();
+
+    // A faint shading gives the disc some volume
+    var grad = ctx.createRadialGradient(c - R * 0.38, c - R * 0.42, R * 0.12, c, c, R * 1.02);
+    grad.addColorStop(0, palette.paper);
+    grad.addColorStop(1, palette.surface);
+    ctx.fillStyle = grad;
+    ctx.beginPath();
+    ctx.arc(c, c, R, 0, 2 * Math.PI);
+    ctx.fill();
 
     // Sphere outline, z axis and equator
     ctx.lineWidth = dpr;
@@ -257,13 +271,15 @@
           ctx.fillStyle = palette.levels[di];
           r = Math.max(1.15, 4.6 - 0.105 * di) * dpr * (pass === 0 ? 0.85 : 1);
         }
+        var rr = pass === 1 ? r * (0.82 + 0.25 * depth) : r;   // nearer points a little larger
+        if (di === bloomL && now - bloomT0 < 420) rr *= 1 + 1.4 * (1 - (now - bloomT0) / 420);
         var sx = c + R * xr, syy = c - R * (yr * sp + z * cp);
-        if (di <= 8) {
+        if (di <= 8 || rr > 3.2 * dpr) {
           ctx.beginPath();
-          ctx.arc(sx, syy, r * 0.62, 0, 2 * Math.PI);
+          ctx.arc(sx, syy, rr * 0.62, 0, 2 * Math.PI);
           ctx.fill();
         } else {
-          ctx.fillRect(sx - r / 2, syy - r / 2, r, r);
+          ctx.fillRect(sx - rr / 2, syy - rr / 2, rr, rr);
         }
       }
     }
@@ -309,7 +325,27 @@
           ctx.fillStyle = palette.hot;
           ctx.beginPath(); ctx.arc(hp.x, hp.y, 4 * dpr, 0, 2 * Math.PI); ctx.fill();
           ctx.globalAlpha = 1;
+        } else {
+          // the state itself, travelling along the arc being drawn
+          var qi = Math.min(segs, Math.floor(shown) + 1), fr = shown - (qi - 1);
+          var gq = path[qi].g, pq = rot(path[qi - 1].p, gq === 0 ? HAX : [0, 0, 1], (gq === 0 ? Math.PI : Math.PI / 4) * fr);
+          var mp = project(pq, c, R, cy, sy, cp, sp);
+          ctx.globalAlpha = mp.depth > 0 ? 1 : 0.4;
+          ctx.fillStyle = gq === 0 ? palette.ink : palette.hot;
+          ctx.strokeStyle = palette.paper; ctx.lineWidth = 2 * dpr;
+          ctx.beginPath(); ctx.arc(mp.x, mp.y, 5 * dpr, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
+          ctx.globalAlpha = 1;
         }
+      }
+
+      // a ring pulse when the ball is hit
+      if (pulseT0 && now - pulseT0 < 700) {
+        var pu = (now - pulseT0) / 700, thp = th0 * (1 + 1.6 * pu), ring2 = [], ctp = Math.cos(thp), stp = Math.sin(thp);
+        for (var m2 = 0; m2 <= 48; m2++) {
+          var ph2 = (m2 / 48) * 2 * Math.PI, c2 = Math.cos(ph2), s2 = Math.sin(ph2);
+          ring2.push([ctp * target[0] + stp * (c2 * e1[0] + s2 * e2[0]), ctp * target[1] + stp * (c2 * e1[1] + s2 * e2[1]), ctp * target[2] + stp * (c2 * e1[2] + s2 * e2[2])]);
+        }
+        strokeCurve(ring2, c, R, cy, sy, cp, sp, palette.hot, 1.5 * dpr, null, 1 - pu);
       }
 
       // the target itself
@@ -339,8 +375,11 @@
     }
   }
 
+  var lastL = -1;
   function updateReadout() {
     var L = slider ? +slider.value : 26;
+    if (L > lastL) { bloomL = L; bloomT0 = performance.now(); }
+    lastL = L;
     if (outL) outL.textContent = L;
     if (outN) outN.textContent = upTo[L].toLocaleString("en-US");
     if (outE) outE.textContent = EPS[L];
@@ -373,7 +412,17 @@
           circuitEl.appendChild(g);
         }
         var k1 = document.createElement("span"); k1.className = "os-circ-ket"; k1.textContent = "≈ target"; circuitEl.appendChild(k1);
+        syncGates();
       }
+    }
+  }
+
+  function syncGates() {
+    if (!circuitEl) return;
+    var boxes = circuitEl.querySelectorAll(".os-gate"), shown = pathShown * boxes.length;
+    for (var i = 0; i < boxes.length; i++) {
+      boxes[i].classList.toggle("is-done", i + 1 <= shown);
+      boxes[i].classList.toggle("is-live", i < shown && i + 1 > shown);
     }
   }
 
@@ -381,13 +430,22 @@
 
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var dragging = false, moved = false, visible = true, raf = 0, last = 0, lastX = 0, lastY = 0, downX = 0, downY = 0;
+  var vyaw = 0, vpitch = 0, lastMoveT = 0;   // drag velocity, for the inertia after release
 
   function tick(t) {
     raf = 0;
     if (reduceMotion || dragging || !visible || document.hidden) { last = 0; return; }
     var dt = last ? Math.min(64, t - last) : 16;
     last = t;
-    yaw += dt * 0.00011;
+    if (Math.abs(vyaw) > 0.00004 || Math.abs(vpitch) > 0.00004) {
+      yaw += vyaw * dt;
+      pitch = Math.max(-1.3, Math.min(1.3, pitch + vpitch * dt));
+      var decay = Math.pow(0.9955, dt);
+      vyaw *= decay; vpitch *= decay;
+    } else {
+      vyaw = vpitch = 0;
+      yaw += dt * 0.00011;
+    }
     draw();
     raf = requestAnimationFrame(tick);
   }
@@ -419,14 +477,16 @@
   var pathRaf = 0;
   function revealPath() {
     if (pathRaf) { cancelAnimationFrame(pathRaf); pathRaf = 0; }
-    if (reduceMotion || path.length < 2) { pathShown = 1; draw(); return; }
+    if (reduceMotion || path.length < 2) { pathShown = 1; syncGates(); draw(); return; }
     pathShown = 0;
-    var t0 = 0, dur = 140 * (path.length - 1) + 300;
+    var t0 = 0, dur = 120 * (path.length - 1) + 300;
     var step = function (t) {
       if (!t0) t0 = t;
       pathShown = Math.min(1, (t - t0) / dur);
+      syncGates();
       draw();
-      pathRaf = pathShown < 1 ? requestAnimationFrame(step) : 0;
+      if (pathShown < 1) pathRaf = requestAnimationFrame(step);
+      else { pathRaf = 0; pulseT0 = performance.now(); start(); }
     };
     pathRaf = requestAnimationFrame(step);
   }
@@ -492,23 +552,29 @@
   if (btnClear) btnClear.addEventListener("click", clearTarget);
 
   canvas.addEventListener("pointerdown", function (e) {
-    dragging = true; moved = false;
-    lastX = downX = e.clientX; lastY = downY = e.clientY;
+    dragging = true; moved = false; vyaw = vpitch = 0;
+    lastX = downX = e.clientX; lastY = downY = e.clientY; lastMoveT = performance.now();
     if (canvas.setPointerCapture) canvas.setPointerCapture(e.pointerId);
   });
   canvas.addEventListener("pointermove", function (e) {
     if (!dragging) return;
     if (Math.abs(e.clientX - downX) + Math.abs(e.clientY - downY) > 4) moved = true;
     if (!moved) return;
-    yaw += (e.clientX - lastX) * 0.01;
-    pitch = Math.max(-1.3, Math.min(1.3, pitch + (e.clientY - lastY) * 0.01));
-    lastX = e.clientX; lastY = e.clientY;
+    var tnow = performance.now(), dtm = Math.max(1, tnow - lastMoveT);
+    var dyaw = (e.clientX - lastX) * 0.01, dpitch = (e.clientY - lastY) * 0.01;
+    yaw += dyaw;
+    pitch = Math.max(-1.3, Math.min(1.3, pitch + dpitch));
+    vyaw = 0.6 * vyaw + 0.4 * (dyaw / dtm);
+    vpitch = 0.6 * vpitch + 0.4 * (dpitch / dtm);
+    lastX = e.clientX; lastY = e.clientY; lastMoveT = tnow;
     draw();
   });
   function release(e) {
     if (!dragging) return;
     dragging = false;
     last = 0;
+    if (performance.now() - lastMoveT > 80) vyaw = vpitch = 0;   // a held pointer leaves no spin
+    vyaw = Math.max(-0.02, Math.min(0.02, vyaw)); vpitch = Math.max(-0.02, Math.min(0.02, vpitch));
     if (!moved && e && e.type === "pointerup") {
       var p = unproject(e.clientX, e.clientY);
       if (p) setTarget(p, true);
