@@ -15,15 +15,19 @@ toc: false
     <h1 class="os-name">Oskar Słowik</h1>
     <p class="os-headline">Researcher and engineer: quantum computing, software and machine learning.</p>
     <p class="os-lede">I am drawn to mathematically elegant problems that can enable new technologies, and I have worked in academia, startups and enterprise R&amp;D, turning research into experimental software, proofs of concept and production systems.</p>
-    <dl class="os-facts">
-      <dt>Now</dt>
-      <dd>Senior Quantum Engineer, PwC: research and development in quantum technologies and AI</dd>
-      <dt>PhD</dt>
-      <dd>Mathematical physics, <a href="https://www.cft.edu.pl/">Center for Theoretical Physics PAS</a>, 2026, on the efficiency of universal gate sets</dd>
-      <dt>Background</dt>
-      <dd>Mathematics, physics, computer science and engineering</dd>
-      <dt>Also</dt>
-      <dd>Qiskit Advocate · QWorld board, 2022–25 · an interest in quantum error correction</dd>
+    <dl class="os-facts os-history">
+      <dt>2025 –</dt>
+      <dd><b>Senior Quantum Engineer, PwC.</b> <span>Research and development in quantum technologies and AI.</span></dd>
+      <dt>2020 – 26</dt>
+      <dd><b>PhD in mathematical physics, <a href="https://www.cft.edu.pl/">Center for Theoretical Physics PAS</a>.</b> <span>The efficiency of universal gate sets; research assistant, 2024–26.</span></dd>
+      <dt>2023 – 25</dt>
+      <dd><b>Ion-trap quantum computer, Warsaw University of Technology.</b> <span>The software stack, from hardware control to algorithms.</span></dd>
+      <dt>2021 – 23</dt>
+      <dd><b>Machine learning engineer, Morai.</b> <span>Transformer models for multivariate time series.</span></dd>
+      <dt>2021</dt>
+      <dd><b>EuroHPC PL programme, CTP PAS.</b> <span>Readout-error mitigation for near-term quantum processors.</span></dd>
+      <dt>2012 – 21</dt>
+      <dd><b>Degrees in mathematics, physics, computer science and engineering</b>, <span>Wrocław and Warsaw.</span></dd>
     </dl>
     <ul class="os-elsewhere">
       <li><a href="https://github.com/Feigenbaum4669"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
@@ -78,23 +82,17 @@ toc: false
   <span class="os-pub-venue">With O. Reardon-Smith and A. Sawicki, <em>J. Phys. A</em> 58, 445301. An improved relation between approximate unitary designs and ε-nets, and a Solovay–Kitaev-type theorem.</span>
   <span class="os-links-row"><span class="os-tag">paper</span><a href="https://doi.org/10.1088/1751-8121/ae0edc">Journal</a><a href="https://arxiv.org/abs/2503.08577">arXiv</a></span>
 </dd>
-<dt>2023 – 25</dt>
-<dd>
-  <span class="os-pub-title">Software stack of an ion-trap quantum computer</span>
-  <span class="os-pub-venue">Warsaw University of Technology. Low-level hardware control (ARTIQ, Sinara) integrated with higher-level quantum software, from algorithms down to the ions.</span>
-  <span class="os-links-row"><span class="os-tag">engineering</span><a href="research.html#publications">Paper</a></span>
-</dd>
-<dt>2021 – 23</dt>
-<dd>
-  <span class="os-pub-title">Transformer models for time series</span>
-  <span class="os-pub-venue">Morai. Deep-learning models for multivariate time series; earlier, Polish-language NLP with DeepSpeed and Megatron.</span>
-  <span class="os-links-row"><span class="os-tag">machine learning</span></span>
-</dd>
 <dt>2021</dt>
 <dd>
   <a class="os-pub-title" href="https://pypi.org/project/qrem/">QREM: readout-error mitigation for near-term devices</a>
-  <span class="os-pub-venue">EuroHPC PL. A Python package for the characterisation and mitigation of readout noise, and a paper on cross-talk models (<em>Open Syst. Inf. Dyn.</em> 32, 2025).</span>
+  <span class="os-pub-venue">A Python package for the characterisation and mitigation of readout noise, and a paper on cross-talk models (<em>Open Syst. Inf. Dyn.</em> 32, 2025).</span>
   <span class="os-links-row"><span class="os-tag">software</span><a href="https://pypi.org/project/qrem/">PyPI</a><a href="https://doi.org/10.1142/S1230161225500192">Journal</a><a href="https://arxiv.org/abs/2311.10661">arXiv</a></span>
+</dd>
+<dt>2020</dt>
+<dd>
+  <a class="os-pub-title" href="https://quantum-journal.org/papers/q-2020-07-20-300/">A link between symmetries of critical states and the structure of SLOCC classes in multipartite systems</a>
+  <span class="os-pub-venue">With A. Sawicki, M. Hebenstreit and B. Kraus, <em>Quantum</em> 4, 300. The symmetries of critical states determine the structure of entanglement classes under local operations.</span>
+  <span class="os-links-row"><span class="os-tag">paper</span><a href="https://quantum-journal.org/papers/q-2020-07-20-300/">Journal</a><a href="https://arxiv.org/abs/1912.00099">arXiv</a></span>
 </dd>
 </dl>
 ```
@@ -102,4 +100,21 @@ toc: false
 ::: {.os-more}
 [All publications →](research.qmd#publications) &nbsp;&nbsp; [Talks →](talks.qmd) &nbsp;&nbsp; [CV →](cv.qmd)
 :::
+
+```{=html}
+<details class="os-shortbio">
+  <summary>Short bio, for event organisers</summary>
+  <p id="os-shortbio-text">Oskar Słowik is a Senior Quantum Engineer at PwC, where he does research and development in quantum technologies and AI. He holds a PhD in mathematical physics from the Center for Theoretical Physics of the Polish Academy of Sciences (2026), for work on the efficiency of universal quantum gate sets, and degrees in mathematics, physics, computer science and engineering. He has worked on the software stack of an ion-trap quantum computer, on machine-learning models for time series and on error mitigation for near-term quantum processors, and is a Qiskit Advocate and a former board member of QWorld.</p>
+  <button type="button" class="os-td-new" id="os-shortbio-copy">Copy</button>
+</details>
+<script>
+(function () {
+  var b = document.getElementById("os-shortbio-copy"), t = document.getElementById("os-shortbio-text");
+  if (!b || !t || !navigator.clipboard) { if (b) b.hidden = true; return; }
+  b.addEventListener("click", function () {
+    navigator.clipboard.writeText(t.textContent.trim()).then(function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1500); });
+  });
+})();
+</script>
+```
 :::

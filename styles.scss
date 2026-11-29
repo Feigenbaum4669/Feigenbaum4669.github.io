@@ -443,6 +443,83 @@ main dl.os-facts > dd {
   }
 }
 
+/* The dated history in the hero: role in weight 500, one muted line under it */
+
+main dl.os-history {
+  grid-template-columns: 5.6rem minmax(0, 1fr);
+  row-gap: 0.7rem;
+}
+
+main dl.os-history > dt {
+  white-space: nowrap;
+}
+
+main dl.os-history > dd {
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+main dl.os-history > dd > b {
+  font-weight: 500;
+}
+
+main dl.os-history > dd > span {
+  color: var(--os-muted);
+}
+
+@media (max-width: 575.98px) {
+  main dl.os-history {
+    grid-template-columns: 4.9rem minmax(0, 1fr);
+  }
+}
+
+/* A collapsed short bio at the end of the home page */
+
+.os-shortbio {
+  margin-top: 2.75rem;
+  max-width: 44rem;
+}
+
+.os-shortbio summary {
+  cursor: pointer;
+  font-family: $font-family-monospace;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--os-faint);
+  list-style: none;
+}
+
+.os-shortbio summary::-webkit-details-marker {
+  display: none;
+}
+
+.os-shortbio summary::before {
+  content: "+";
+  display: inline-block;
+  width: 1.1rem;
+  color: var(--os-accent);
+}
+
+.os-shortbio[open] summary::before {
+  content: "−";
+}
+
+.os-shortbio summary:hover {
+  color: var(--os-accent);
+}
+
+.os-shortbio p {
+  margin: 0.9rem 0 0.4rem 1.1rem;
+  font-size: 0.97rem;
+  line-height: 1.55;
+  color: var(--os-muted);
+}
+
+.os-shortbio .os-td-new {
+  margin-left: 1.1rem;
+}
+
 .os-elsewhere {
   list-style: none;
   display: flex;

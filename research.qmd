@@ -30,7 +30,7 @@ listing:
     date-format: "YYYY"
 ---
 
-My research lies between mathematical physics and quantum computing. Most of it concerns the efficiency of universal gate sets: how the geometry of the unitary group limits what circuits over a fixed set of gates can do, and at what cost. The tools are spectral gaps, approximate unitary designs and ε-nets, with an emphasis on bounds whose constants are explicit or can be computed. The applied side of my work, in quantum software and machine learning, is on the [CV](cv.qmd).
+My research lies between mathematical physics and quantum computing. Most of it concerns the efficiency of universal gate sets: how the geometry of the unitary group limits what circuits over a fixed set of gates can do, and at what cost. The tools are spectral gaps, approximate unitary designs and ε-nets, with an emphasis on bounds whose constants are explicit or can be computed. I am also interested in quantum error correction, the subject of a project funded by a microgrant from the CTP PAS Competition for Young Scientists. The applied side of my work, in quantum software and machine learning, is on the [CV](cv.qmd).
 
 ## Efficiency of universal gate sets
 

@@ -10,7 +10,9 @@ project:
 
 website:
   title: "Oskar Słowik"
-  description: "Quantum computing researcher and engineer. PhD in physics from the Center for Theoretical Physics, Polish Academy of Sciences."
+  description: "Researcher and engineer in quantum computing, software and machine learning. PhD in mathematical physics from the Center for Theoretical Physics PAS; Senior Quantum Engineer at PwC."
+  image: assets/card.png
+  twitter-card: true
   site-url: https://feigenbaum4669.github.io
   repo-url: https://github.com/Feigenbaum4669/Feigenbaum4669.github.io
   favicon: assets/favicon.svg
