@@ -1,10 +1,6 @@
 project:
   type: website
   output-dir: _site
-  render:
-    - "*.qmd"
-    - "posts/index.qmd"
-    - "!posts/*/"
   resources:
     - "assets/**"
 
@@ -39,7 +35,12 @@ website:
   page-footer:
     left: "© 2026 Oskar Słowik"
     center: '<a class="os-delta" href="https://en.wikipedia.org/wiki/Feigenbaum_constants" title="The first Feigenbaum constant.">δ = 4.669 201 609 102 990 671 853 203 820…</a>'
-    right: "[Quarto](https://quarto.org) · [Source](https://github.com/Feigenbaum4669/Feigenbaum4669.github.io)"
+    right: "[Quarto](https://quarto.org) · [Source](https://github.com/Feigenbaum4669/Feigenbaum4669.github.io) · Made with AI assistance"
+
+# A page with an `ai-note` field in its front matter (the posts) gets the note
+# rendered under its title block.
+filters:
+  - filters/ai-note.lua
 
 format:
   html:

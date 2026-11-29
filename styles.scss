@@ -1319,6 +1319,24 @@ a.os-post-title:hover {
   margin-top: 0.45rem;
 }
 
+/* Note under a post's title, from the `ai-note` front-matter field
+   (filters/ai-note.lua). */
+
+.os-ai-note {
+  max-width: 34em;
+  margin: -0.5rem 0 2.5rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--os-rule);
+  color: var(--os-muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.os-ai-note p {
+  margin: 0;
+}
+
 /* ---------- Picks ---------- */
 
 .os-picks p {
