@@ -2,8 +2,8 @@
 format:
   html:
     html-math-method: plain
-title: "Work"
-description: "Current work in quantum technologies and AI, research in the mathematics of quantum computation, past projects in quantum software and machine learning, and all publications."
+title: "Research"
+description: "The efficiency of universal gate sets, approximate unitary designs and ε-nets, multipartite entanglement, and a list of all publications."
 toc: true
 toc-title: "Contents"
 listing:
@@ -30,43 +30,27 @@ listing:
     date-format: "YYYY"
 ---
 
-My work spans quantum computing, software engineering and machine learning. Most of it is applied; the research side is mathematical and concerns what circuits over a fixed set of gates can do, and at what cost.
+My research lies between mathematical physics and quantum computing. Most of it concerns the efficiency of universal gate sets: how the geometry of the unitary group limits what circuits over a fixed set of gates can do, and at what cost. The tools are spectral gaps, approximate unitary designs and ε-nets, with an emphasis on bounds whose constants are explicit or can be computed. The applied side of my work, in quantum software and machine learning, is on the [CV](cv.qmd).
 
-## Current work
-
-At PwC I do research and development within the US Commercial Technology & Innovation Office, in quantum technologies and artificial intelligence: methods, prototypes and software that bridge research and commercial deployment for enterprise applications.
-
-## Research
-
-My research lies between mathematical physics and quantum computing. It is about the efficiency of universal gate sets: how the geometry of the unitary group limits what can be computed with circuits over a fixed set of gates, and at what cost. The tools are spectral gaps, approximate unitary designs and ε-nets, with an emphasis on bounds whose constants are explicit or can be computed.
-
-### Efficiency of universal gate sets
+## Efficiency of universal gate sets
 
 A universal gate set can approximate every unitary, but the circuit length required for precision ε depends strongly on the gate set. Calculable lower bounds on the efficiency of universal gate sets, derived from spectral gaps at finite scales, are given in [*J. Phys. A* 56, 115304 (2023)](https://doi.org/10.1088/1751-8121/acbd24) ([arXiv](https://arxiv.org/abs/2201.11774)). The quantum circuit overhead, which compares gate sets of the same size directly, is introduced in [*Phys. Rev. A* 114 (2026)](https://doi.org/10.1103/vxx6-xtkz) ([arXiv](https://arxiv.org/abs/2505.00683)).
 
-### t-designs and ε-nets
+## t-designs and ε-nets
 
 Approximate unitary *t*-designs reproduce the first *t* moments of the Haar measure, and ε-nets cover the unitary group to precision ε. Fundamental solutions of the heat equation on unitary groups yield an improved relation between the two notions, established in [*J. Phys. A* 58, 445301 (2025)](https://doi.org/10.1088/1751-8121/ae0edc) ([arXiv](https://arxiv.org/abs/2503.08577)).
 
-### PhD thesis
+## PhD thesis
 
-[*Spectral gaps, t-designs and ε-nets in quantum computing*](https://www.cft.edu.pl/wp-content/uploads/2025/10/PhD_Thesis.pdf). Center for Theoretical Physics, Polish Academy of Sciences, defended on 25 June 2026. The research was carried out in the [Quantum Mathematics group](https://quantmath.pl) at CTP PAS.
+[*Spectral gaps, t-designs and ε-nets in quantum computing*](https://www.cft.edu.pl/wp-content/uploads/2025/10/PhD_Thesis.pdf). Center for Theoretical Physics, Polish Academy of Sciences, defended on 25 June 2026; the research was carried out in the [Quantum Mathematics group](https://quantmath.pl).
 
 The Solovay–Kitaev theorem guarantees that every universal gate set closed under inverses approximates every unitary with circuits of polylogarithmic length, and some gate sets are known to achieve logarithmic length. The thesis bounds the efficiency of universal gate sets in terms of the spectral gaps of their moment operators, with an emphasis on gaps at finite scales, which can be computed numerically.
 
 Using a correspondence between δ-approximate *t*-designs and ε-nets based on heat kernels on the unitary group, the thesis derives a Solovay–Kitaev-type theorem with an improved dependence on δ and the same dependence on *t*. It gives a simple proof, with calculable constants, that the spectral gap decays at most polylogarithmically, and it introduces the *quantum circuit overhead*, a measure for comparing gate sets that admits simple upper bounds by formulas and numerics. Applied to random single-qubit gate sets, the Clifford+T gate set and the super-golden gates, these bounds show that the T gate is a markedly suboptimal completion of the Clifford group.
 
-### Multipartite entanglement
+## Multipartite entanglement
 
 My earliest work concerned entanglement classes under stochastic local operations and classical communication (SLOCC). Building on my BSc thesis in physics, [*Quantum* 4, 300 (2020)](https://quantum-journal.org/papers/q-2020-07-20-300/) ([arXiv](https://arxiv.org/abs/1912.00099)) shows how the symmetries of critical states determine the structure of SLOCC classes. The follow-up, based on my MSc thesis in physics, constructs locally maximally entangled states with arbitrary prescribed local symmetries ([*Quantum* 5, 450 (2021)](https://quantum-journal.org/papers/q-2021-05-01-450/); [arXiv](https://arxiv.org/abs/2011.04078)).
-
-## Past projects
-
-*Ion-trap quantum computer* (2023–2025). At Warsaw University of Technology I contributed to the software stack of an ion-trap quantum computer, connecting ARTIQ and Sinara hardware control to higher-level quantum software; the architecture is described in a [paper](#publications) in *Elektronika* (2023).
-
-*Readout noise* (2021). In the EuroHPC PL programme I worked on the characterisation and mitigation of readout errors in near-term processors. The methods for reconstructing, benchmarking and validating cross-talk models of readout noise are published in [*Open Syst. Inf. Dyn.* 32, 2550019 (2025)](https://doi.org/10.1142/S1230161225500192) ([arXiv](https://arxiv.org/abs/2311.10661)) and implemented in the [QREM](https://pypi.org/project/qrem/) Python package.
-
-*Machine learning* (2021–2023). At Morai I built transformer models for multivariate time series, after an internship on Polish-language NLP with DeepSpeed and Megatron.
 
 ## Publications
 

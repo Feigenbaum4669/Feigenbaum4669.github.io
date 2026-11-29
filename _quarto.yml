@@ -25,7 +25,7 @@ website:
     right:
       - text: Home
         href: index.qmd
-      - text: Work
+      - text: Research
         href: research.qmd
       - text: Talks
         href: talks.qmd

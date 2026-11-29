@@ -266,4 +266,26 @@
   resize();
   start();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
+
+  // On load, let the net fill in: sweep the slider from 0 to its initial value once.
+  // Stops as soon as the reader touches the slider or the sphere.
+  if (slider && !reduceMotion) {
+    var target = +slider.value, t0 = 0, introRaf = 0, DUR = 1800;
+    var stop = function () { if (introRaf) { cancelAnimationFrame(introRaf); introRaf = 0; slider.value = target; updateReadout(); draw(); } };
+    slider.addEventListener("pointerdown", stop, { once: true });
+    slider.addEventListener("keydown", stop, { once: true });
+    canvas.addEventListener("pointerdown", stop, { once: true });
+    var step = function (t) {
+      if (!t0) t0 = t;
+      var u = Math.min(1, (t - t0) / DUR);
+      var e = 1 - Math.pow(1 - u, 3);
+      slider.value = Math.round(target * e);
+      updateReadout();
+      draw();
+      introRaf = u < 1 ? requestAnimationFrame(step) : 0;
+    };
+    slider.value = 0;
+    updateReadout();
+    introRaf = requestAnimationFrame(step);
+  }
 })();
