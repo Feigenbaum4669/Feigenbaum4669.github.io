@@ -14,4 +14,4 @@ listing:
   feed: true
 ---
 
-The first notes are in preparation.
+Subscribe by [RSS](index.xml).
