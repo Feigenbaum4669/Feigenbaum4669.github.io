@@ -1,7 +1,7 @@
 ---
 draft: false
 ai-note: "Drafted with the help of an AI model, then revised by me; I have checked the mathematics and the figures, and any errors are mine."
-title: "Universality of quantum gates: an irrational angle, two generic circles, and a finite test"
+title: "Universality of quantum gates, from circles to a finite test"
 description: "Why the Hadamard and T gates generate every single-qubit operation, explained on a circle and then on the Bloch sphere, and how the universality of any gate set can be decided by one finite computation. Along the way, the circle is seen to be universal without a spectral gap. With four interactive figures."
 author: "Oskar Słowik"
 date: "2026-12-03"
