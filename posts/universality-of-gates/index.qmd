@@ -1,7 +1,7 @@
 ---
 draft: false
 ai-note: "Drafted with the help of an AI model, then revised by me; I have checked the mathematics and the figures, and any errors are mine."
-title: "Universality of quantum gates: an irrational angle, two circles, and a finite test"
+title: "Universality of quantum gates: an irrational angle, two generic circles, and a finite test"
 description: "Why the Hadamard and T gates generate every single-qubit operation, explained on a circle and then on the Bloch sphere, and how the universality of any gate set can be decided by one finite computation. Along the way, the circle is seen to be universal without a spectral gap. With four interactive figures."
 author: "Oskar Słowik"
 date: "2026-12-03"
@@ -19,7 +19,7 @@ format:
       url: "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"
 ---
 
-A gate set $\mathcal S \subset \mathrm{PU}(d)$ is *universal* if the circuits over $\mathcal S$, the finite products of its elements, are dense in $\mathrm{PU}(d)$: every operation on $d$-dimensional states can be approximated to any accuracy. The thesis [[1]](#ref-1) takes universality for granted and asks how long the circuits must be; this post is about the prior question of whether a given gate set is universal at all. We discuss it in two steps. The first is the standard single-qubit example, the gate set $\{H, T\}$ of the Hadamard gate and $T = \mathrm{diag}(1, e^{i\pi/4})$, for which universality rests on two elementary facts: that the powers of a rotation by an angle incommensurable with $\pi$ fill a circle, and that two circles of rotations about different axes fill the whole rotation group. Both can be watched, in Figures 1 and 4. The second step is a general criterion, due to [[2]](#ref-2), [[3]](#ref-3) and [[4]](#ref-4): universality of any finite $\mathcal S \subset \mathrm{PU}(d)$ is equivalent to the equality of two numbers, the dimension of the commutant of $\mathcal S$ in one fixed tensor power representation and its value for the whole group, which for a qubit is $132$. This turns a question about density, an infinite matter, into a computation with finitely many linear equations, and a qubit version of it runs in Figure 5. In between, the circle serves a second purpose: it is the simplest example of a universal gate set without a spectral gap, and we work out what that costs.
+A gate set $\mathcal S \subset \mathrm{PU}(d)$ is *universal* if the circuits over $\mathcal S$, the finite products of its elements, are dense in $\mathrm{PU}(d)$: every operation on $d$-dimensional states can be approximated to any accuracy. The thesis [[1]](#ref-1) takes universality for granted and asks how long the circuits must be; this post is about the prior question of whether a given gate set is universal at all. We discuss it in two steps. The first is the standard single-qubit example, the gate set $\{H, T\}$ of the Hadamard gate and $T = \mathrm{diag}(1, e^{i\pi/4})$, for which universality rests on two elementary facts: that the powers of a rotation by an angle incommensurable with $\pi$ fill a circle, and that two generic circles of rotations, about axes that are neither equal nor opposite, fill the whole rotation group. Both can be watched, in Figures 1 and 4. The second step is a general criterion, due to [[2]](#ref-2), [[3]](#ref-3) and [[4]](#ref-4): universality of any finite $\mathcal S \subset \mathrm{PU}(d)$ is equivalent to the equality of two numbers, the dimension of the commutant of $\mathcal S$ in one fixed tensor power representation and its value for the whole group, which for a qubit is $132$. This turns a question about density, an infinite matter, into a computation with finitely many linear equations, and a qubit version of it runs in Figure 5. In between, the circle serves a second purpose: it is the simplest example of a universal gate set without a spectral gap, and we work out what that costs.
 
 Throughout, $\mathrm{PU}(d) = \mathrm U(d)/\mathrm U(1)$ is the group of unitaries up to phase, and for a qubit we use the identification $\mathrm{PU}(2) = \mathrm{SO}(3)$: a unitary acts on the Bloch sphere $S^2$ by a rotation, every rotation arises, and two unitaries act in the same way exactly when they differ by a phase. We write $R_n(\alpha)$ for the rotation by the angle $\alpha$ about the unit vector $n$, $e_1, e_2, e_3$ for the coordinate axes, and $d(x, y) = \arccos(x \cdot y) \in [0, \pi]$ for the angle between two points of the sphere.
 
@@ -218,10 +218,10 @@ Three consequences deserve comment, and Figures 2 and 3 show them.
 Let $\nu = \sum_{j=1}^m p_j \delta_{\alpha_j}$ be a probability measure on the circle with finitely many atoms. Using Dirichlet's theorem on simultaneous approximation, which provides for every $N \ge 1$ an integer $1 \le k \le N^m$ with $\|k\alpha_j/2\pi\| \le 1/N$ for all $j$, show that $1 - |\hat\nu(k)| \le 2\pi^2/N^2$ for this $k$, and deduce that $\inf_t \big(1 - \delta(\nu, t)\big) = 0$: no finitely supported measure on the circle has a spectral gap. Show that the same holds on every torus $\mathrm U(1)^n$.
 :::
 
-## Two circles fill the sphere {#sec-sphere}
+## Two generic circles of rotations are universal {#sec-sphere}
 
 ::: {#prp-twocircles}
-## Two circles of rotations generate SO(3)
+## Two generic circles of rotations generate SO(3)
 Let $n, m \in S^2$ with $m \ne \pm n$, and let $G$ be the closure of the subgroup of $\mathrm{SO}(3)$ generated by the rotations about $n$ and the rotations about $m$. Then $G = \mathrm{SO}(3)$.
 :::
 
